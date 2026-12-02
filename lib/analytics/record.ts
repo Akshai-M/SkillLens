@@ -27,15 +27,23 @@ export async function recordPublishedReports(studentId: string, reports: Publish
   const d = await db();
   for (const r of reports) {
     await d.query(
-      `INSERT INTO skilllens.reports AS r (report_key, student_id, competency, interview_date, published_at)
-       VALUES ($1, $2, $3, $4, $5)
+      `INSERT INTO skilllens.reports AS r (report_key, student_id, competency, interview_date, published_at, hidden_from_student)
+       VALUES ($1, $2, $3, $4, $5, $6)
        ON CONFLICT (report_key) DO UPDATE SET
          student_id = EXCLUDED.student_id,
          competency = EXCLUDED.competency,
          interview_date = EXCLUDED.interview_date,
          published_at = coalesce(EXCLUDED.published_at, r.published_at),
+         hidden_from_student = EXCLUDED.hidden_from_student,
          last_recorded_at = now()`,
-      [r.key, studentId, r.competency, r.interviewDate, r.publishedAt == null ? null : new Date(r.publishedAt).toISOString()],
+      [
+        r.key,
+        studentId,
+        r.competency,
+        r.interviewDate,
+        r.publishedAt == null ? null : new Date(r.publishedAt).toISOString(),
+        r.hiddenFromStudent,
+      ],
     );
   }
 }

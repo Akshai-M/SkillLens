@@ -182,6 +182,24 @@ async function Dashboard({ filters }: { filters: AnalyticsFilters }) {
         )}
       </Section>
 
+      {/* Admin sees feedback that the student can't */}
+      <Section title="Hidden from students" note="Completed interviews where the admin view shows feedback the student's report doesn't. Updated when each student signs in or refetches.">
+        {a.reports.hiddenFromStudents.length === 0 ? (
+          <p className="rounded-md border border-line bg-slate-50 px-3 py-2.5 text-sm text-slate-700">None. Every feedback item the admin sees is visible to the student.</p>
+        ) : (
+          <>
+            <p className="mb-3 rounded-md bg-bad-soft px-3 py-2 text-sm text-bad">
+              {a.reports.hiddenFromStudents.length} {a.reports.hiddenFromStudents.length === 1 ? "report" : "reports"} with feedback the student can&apos;t see. Check the sheet and the student&apos;s report.
+            </p>
+            <Table
+              head={["Student", "Competency", "Interview date", "Published"]}
+              rows={a.reports.hiddenFromStudents.map((r) => [r.email, r.competency || "—", r.interviewDate || "—", formatIst(r.publishedAt)])}
+              empty="None."
+            />
+          </>
+        )}
+      </Section>
+
       {/* Time on report sections */}
       <Section title="Time on report sections" note="Active time on each report tab, for reports opened in the selected range.">
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
