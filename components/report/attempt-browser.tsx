@@ -86,7 +86,7 @@ export function AttemptBrowser({
       ) : (
         <section className="rounded-2xl border border-line bg-surface p-8">
           <p className="text-lg font-semibold">No scored interview yet</p>
-          <p className="mt-1 text-subtle">Your best result will show here once a completed interview has been reviewed and released.</p>
+          <p className="mt-1 text-subtle">Your best result will show here once a completed interview has been scored.</p>
         </section>
       )}
     </div>
@@ -122,7 +122,7 @@ function History({
           {attempts.map((a) => {
             const scored = isScored(a);
             const cleared = isCleared(a.clearance);
-            const status = a.status === "completed" && !a.released ? "Under review" : STATUS_LABEL[a.status] ?? "Scheduled";
+            const status = a.status === "completed" && a.score === null ? "Under review" : STATUS_LABEL[a.status] ?? "Scheduled";
             // Students who didn't clear never see a level; admins see the recorded one.
             const level = showLevels ? a.admin?.level || a.level : cleared ? a.level : "";
             return (

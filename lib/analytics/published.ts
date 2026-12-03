@@ -10,6 +10,8 @@ export type PublishedReport = {
   interviewDate: string;
   /** "Feedback Submitted At" as UTC milliseconds, used as the publication time. */
   publishedAt: number | null;
+  /** The admin view shows feedback this report's student can't see. */
+  hiddenFromStudent: boolean;
 };
 
 const SHEET_TO_COMPETENCY = new Map(COMPETENCIES.flatMap((c) => c.sheets.map((s) => [s.name, c.slug] as const)));
@@ -34,20 +36,28 @@ export function parseSubmittedAt(value: string): number | null {
   return Date.UTC(Number(y), month - 1, day, hour, Number(mm), Number(ss ?? 0)) - IST_OFFSET_MS;
 }
 
-/** Completed interviews whose result has been released to the student. */
-export function publishedReports(raw: Record<string, SheetRow[]>): PublishedReport[] {
-  const requireShared = process.env.REPORT_REQUIRE_SHARED !== "false";
+/**
+ * Completed interviews that have feedback. `feedback` maps report keys to whether the admin view
+ * and the student's copy have feedback (see sheets.ts). A completed interview with no feedback yet
+ * is "under review" for the student and is not counted.
+ */
+export function publishedReports(raw: Record<string, SheetRow[]>, feedback: Map<string, { admin: boolean; student: boolean }>): PublishedReport[] {
   const out = new Map<string, PublishedReport>();
   for (const [sheet, rows] of Object.entries(raw)) {
     const competency = SHEET_TO_COMPETENCY.get(sheet);
     if (!competency) continue;
     for (const row of rows) {
       if (!field(row, "UID") || field(row, "Status").toLowerCase() !== "completed") continue;
-      if (requireShared && field(row, "Result shared with students status") === "") continue;
       const key = reportKey(sheet, row);
-      if (!out.has(key)) {
-        out.set(key, { key, competency, interviewDate: field(row, "Date"), publishedAt: parseSubmittedAt(field(row, "Feedback Submitted At")) });
-      }
+      const state = feedback.get(key);
+      if (out.has(key) || !state || !(state.admin || state.student)) continue;
+      out.set(key, {
+        key,
+        competency,
+        interviewDate: field(row, "Date"),
+        publishedAt: parseSubmittedAt(field(row, "Feedback Submitted At")),
+        hiddenFromStudent: state.admin && !state.student,
+      });
     }
   }
   return [...out.values()];

@@ -1,8 +1,10 @@
 import { publishedReports, type PublishedReport } from "./analytics/published";
-import { ALL_SHEET_NAMES } from "./competencies";
+import { ALL_SHEET_NAMES, COMPETENCIES } from "./competencies";
 import { field, normalizeKey, type SheetRow } from "./report/fields";
 import { normalizeAiReport } from "./report/ai";
-import { ADMIN_KEY, AI_REPORT_KEY, RELEASED_KEY, type StudentData } from "./report/parse";
+import { ADMIN_KEY, AI_REPORT_KEY, hasFeedback, reportKey, toInterview, type StudentData } from "./report/parse";
+
+const SHEET_DEFS = new Map(COMPETENCIES.flatMap((c) => c.sheets.map((s) => [s.name, s] as const)));
 
 type SheetsResponse = {
   ok: boolean;
@@ -31,15 +33,10 @@ const PRIVATE_COLUMNS = new Set(
   ].map(normalizeKey),
 );
 
-/** Columns kept for an interview whose result hasn't been released yet. */
-const UNRELEASED_COLUMNS = new Set(["UID", "Candidate Name", "Candidate Email", "Round", "Date", "Time", "Status"].map(normalizeKey));
-
 const LEVEL_COLUMNS = new Set(["Levels", "Level", "Verdict Band"].map(normalizeKey));
 
-/** Prepares a row for a student's browser: private columns, unreleased feedback and internal notes removed. */
+/** Prepares a row for a student's browser: private columns and internal notes removed. */
 function sanitize(row: SheetRow): SheetRow {
-  const completed = field(row, "Status").toLowerCase() === "completed";
-  const released = !completed || process.env.REPORT_REQUIRE_SHARED === "false" || field(row, "Result shared with students status") !== "";
   // Students who didn't clear see a target level instead of their level or verdict band.
   const notCleared = /not\s*cleared/i.test(field(row, "Clearance Status"));
 
@@ -48,7 +45,6 @@ function sanitize(row: SheetRow): SheetRow {
     const key = normalizeKey(k);
     const value = String(v ?? "").trim();
     if (!value || PRIVATE_COLUMNS.has(key)) continue;
-    if (!released && !UNRELEASED_COLUMNS.has(key)) continue;
     if (notCleared && LEVEL_COLUMNS.has(key)) continue;
     if (key === AI_REPORT_KEY) {
       // Keep only the student-facing parts of the JSON report (drops internal_only etc.).
@@ -58,7 +54,6 @@ function sanitize(row: SheetRow): SheetRow {
     }
     clean[k] = value;
   }
-  clean[RELEASED_KEY] = released ? "yes" : "no";
   return clean;
 }
 
@@ -75,9 +70,27 @@ function adminRow(row: SheetRow): SheetRow {
     }
     clean[k] = value;
   }
-  clean[RELEASED_KEY] = "yes";
   clean[ADMIN_KEY] = "yes";
   return clean;
+}
+
+/**
+ * For each completed interview: whether the admin view has feedback, and whether the student's
+ * copy does. admin && !student means the student-side cleaning dropped content (should never happen).
+ */
+function feedbackByKey(raw: Record<string, SheetRow[]>): Map<string, { admin: boolean; student: boolean }> {
+  const out = new Map<string, { admin: boolean; student: boolean }>();
+  for (const [sheet, rows] of Object.entries(raw)) {
+    const def = SHEET_DEFS.get(sheet);
+    if (!def) continue;
+    for (const row of rows) {
+      if (field(row, "Status").toLowerCase() !== "completed") continue;
+      const key = reportKey(sheet, row);
+      if (out.has(key)) continue;
+      out.set(key, { admin: hasFeedback(toInterview(adminRow(row), def)), student: hasFeedback(toInterview(sanitize(row), def)) });
+    }
+  }
+  return out;
 }
 
 /** The same interview can appear more than once; keep the most complete copy. */
@@ -135,7 +148,7 @@ export async function fetchStudentData(email: string): Promise<StudentData> {
  */
 export async function fetchStudentBundle(email: string): Promise<{ data: StudentData; reports: PublishedReport[] }> {
   const raw = await fetchRows(email);
-  return { data: build(email, raw, sanitize), reports: publishedReports(raw) };
+  return { data: build(email, raw, sanitize), reports: publishedReports(raw, feedbackByKey(raw)) };
 }
 
 /** Full, unfiltered data for the admin dashboard. Never stored in the browser. */

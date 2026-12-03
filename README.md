@@ -25,7 +25,6 @@ bun dev                # http://localhost:3000
 | `SHEETS_API_URL` | Apps Script `/exec` URL. The app adds `?email=…&sheets=…` per request. |
 | `SESSION_SECRET` | Long random string used to sign session cookies. |
 | `ADMIN_PASSWORD` | Password for the `/admin` dashboard. |
-| `REPORT_REQUIRE_SHARED` | `true` hides a result until "Result shared with students status" is filled in. |
 | `DATABASE_URL` | Postgres for user analytics (e.g. Neon). Required in production. Locally, without it, an embedded database is created in `.data/`. |
 
 Generate a secret with `openssl rand -hex 32`.
@@ -46,7 +45,6 @@ Set the environment variables above on the host. They are never committed.
 - Before data reaches the browser, the server removes:
   - interviewer names, recording and transcript links, and audit fields
   - the JSON report's `internal_only` notes
-  - feedback that hasn't been released yet
   - level and verdict band for students who didn't clear
 - `/admin` fetches the full, unfiltered data on demand and never stores it in the browser.
 - Reports can be downloaded as a PDF from each competency page.

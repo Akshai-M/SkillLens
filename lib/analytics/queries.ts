@@ -47,6 +47,14 @@ export type PracticeQuestionStat = { question: string; competency: string; link:
 
 export type Bucket = { bucket: string; visitors: number; visits: number; newVisitors: number; returningVisitors: number };
 export type Breakdown = { label: string; users: number; sessions: number };
+export type HiddenReport = {
+  key: string;
+  competency: string;
+  email: string;
+  interviewDate: string;
+  publishedAt: number | null;
+};
+
 export type ReportStat = {
   key: string;
   competency: string;
@@ -90,6 +98,8 @@ export type Analytics = {
     views: number;
     uniqueViewers: number;
     notViewedStudents: string[];
+    /** Reports where the admin view shows feedback the student can't see (as of their last sign-in or refetch). */
+    hiddenFromStudents: HiddenReport[];
     repeatViews: number;
     studentsWithRepeats: number;
     avgViewMs: number;
@@ -145,7 +155,7 @@ export async function getAnalytics(filters: AnalyticsFilters): Promise<Analytics
   const [studentRows, publishedRows] = await Promise.all([
     d.query(`SELECT email, name FROM skilllens.students`),
     d.query(
-      `SELECT r.report_key, r.competency, s.email, r.published_at
+      `SELECT r.report_key, r.competency, r.interview_date, r.hidden_from_student, s.email, r.published_at
        FROM skilllens.reports r JOIN skilllens.students s ON s.id = r.student_id`,
     ),
   ]);
@@ -155,6 +165,8 @@ export async function getAnalytics(filters: AnalyticsFilters): Promise<Analytics
       key: String(r.report_key),
       competency: String(r.competency),
       email: String(r.email),
+      interviewDate: String(r.interview_date ?? ""),
+      hiddenFromStudent: r.hidden_from_student === true,
       publishedAt: ms(r.published_at),
     })),
   };
@@ -445,6 +457,10 @@ export async function getAnalytics(filters: AnalyticsFilters): Promise<Analytics
     views: reportRows.reduce((t, r) => t + num(r.views), 0),
     uniqueViewers: reportRows.length,
     notViewedStudents: [...studentsWithPublished].filter((e) => !viewedEmails.has(e)).sort(),
+    hiddenFromStudents: roster.reports
+      .filter((r) => r.hiddenFromStudent)
+      .map((r) => ({ key: r.key, competency: r.competency, email: r.email, interviewDate: r.interviewDate, publishedAt: r.publishedAt }))
+      .sort((a, b) => (b.publishedAt ?? 0) - (a.publishedAt ?? 0)),
     repeatViews: perReport.reduce((t, r) => t + Math.max(0, r.views - 1), 0),
     studentsWithRepeats: new Set(perReport.filter((r) => r.views > 1).map((r) => r.email)).size,
     avgViewMs: totalViews ? totalViewMs / totalViews : 0,

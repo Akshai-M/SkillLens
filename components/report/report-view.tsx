@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import type { Competency } from "@/lib/competencies";
 import { formatDate } from "@/lib/report/fields";
-import { isCleared, levelStatus, type Interview } from "@/lib/report/parse";
+import { hasFeedback, isCleared, levelStatus, type Interview } from "@/lib/report/parse";
 import { trackReportOpen, trackReportSection } from "@/lib/analytics/tracker";
 import { downloadMarkdown, reportToMarkdown } from "./export-markdown";
 import { ReportHero } from "./report-hero";
@@ -54,9 +54,10 @@ export function ReportView({
   const [selectedDomain, setSelectedDomain] = useState<string | undefined>();
   const [rawOpen, setRawOpen] = useState(false);
 
-  // Record a report view (and its viewing time) for released reports a student opens.
+  // Record a report view (and its viewing time) for completed reports with feedback a student opens.
   // Admin lookups carry `interview.admin` and are never counted.
-  const viewable = interview.status === "completed" && interview.released && !interview.admin;
+  const underReview = interview.status === "completed" && !hasFeedback(interview) && !interview.admin;
+  const viewable = interview.status === "completed" && !interview.admin && !underReview;
   useEffect(() => {
     if (!viewable) return;
     return trackReportOpen(competency.slug, interview.key);
@@ -68,13 +69,13 @@ export function ReportView({
   }, [viewable, tab, interview.key]);
   const slot = actionsSlot ?? null;
 
-  if (interview.status !== "completed" || !interview.released) {
+  if (interview.status !== "completed" || underReview) {
     const msg =
       interview.status !== "completed"
         ? STATUS_MESSAGES[interview.status] ?? STATUS_MESSAGES.scheduled
         : {
             title: "Your report is being finalised",
-            body: "Your interview is complete. Feedback is reviewed before it's shared, and will show up here once it's released.",
+            body: "Your interview is complete. Feedback will show up here once it's ready.",
           };
     return (
       <section className="rounded-lg border border-line bg-white p-4 sm:p-8">

@@ -2,9 +2,6 @@ import { CLEARANCE_TARGET_LEVEL, type Competency, type Rubric, type SheetDef } f
 import { matchKey, type AiDomain, type AiReport } from "./ai";
 import { field, interviewTimestamp, normalizeKey, num, timeMinutes, type SheetRow } from "./fields";
 
-/** Set by the server on every row: whether the result has been released to the student. */
-export const RELEASED_KEY = "__released";
-
 /** Set only on rows prepared for the admin dashboard. */
 export const ADMIN_KEY = "__admin";
 
@@ -60,7 +57,6 @@ export type Interview = {
   date: string;
   time: string;
   status: string;
-  released: boolean;
   score: number | null;
   verdictBand: string;
   clearance: string;
@@ -162,7 +158,7 @@ export function reportKey(sheetName: string, row: SheetRow): string {
   return [sheetName, field(row, "UID"), field(row, "Date"), field(row, "Time")].join("|");
 }
 
-function toInterview(row: SheetRow, sheet: SheetDef): Omit<Interview, "attemptNo"> {
+export function toInterview(row: SheetRow, sheet: SheetDef): Omit<Interview, "attemptNo"> {
   const skills: SkillResult[] = sheet.skills.map((skill) => {
     const key = skill.key ?? skill.column;
     const card = parseCard(field(row, skill.column));
@@ -189,7 +185,6 @@ function toInterview(row: SheetRow, sheet: SheetDef): Omit<Interview, "attemptNo
     date: field(row, "Date"),
     time: field(row, "Time"),
     status: (field(row, "Status") || "scheduled").toLowerCase(),
-    released: row[RELEASED_KEY] !== "no",
     score: score100 ?? (score5 !== null ? Math.round(score5 * 20) : null),
     verdictBand: field(row, "Verdict Band"),
     clearance: field(row, "Clearance Status"),
@@ -224,11 +219,21 @@ export function getAttempts(data: StudentData, competency: Competency): Intervie
     .reverse();
 }
 
-export function isScored(i: Interview): boolean {
-  return i.status === "completed" && i.released && i.score !== null;
+/** Whether an interview has any feedback a student can read: a written report, sheet feedback, scores or checks. */
+export function hasFeedback(i: Pick<Interview, "structured" | "overallFeedback" | "integrityChecks" | "skills">): boolean {
+  return Boolean(
+    i.structured ||
+      i.overallFeedback ||
+      i.integrityChecks.length > 0 ||
+      i.skills.some((s) => s.rating !== null || s.observed || s.remarks),
+  );
 }
 
-/** Highest-scoring released attempt; the more recent one wins a tie. */
+export function isScored(i: Interview): boolean {
+  return i.status === "completed" && i.score !== null;
+}
+
+/** Highest-scoring attempt; the more recent one wins a tie. */
 export function bestAttempt(attempts: Interview[]): Interview | undefined {
   let best: Interview | undefined;
   for (const a of attempts) {

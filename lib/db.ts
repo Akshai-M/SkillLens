@@ -32,6 +32,7 @@ CREATE TABLE IF NOT EXISTS skilllens.reports (
   last_recorded_at timestamptz NOT NULL DEFAULT now()
 );
 CREATE INDEX IF NOT EXISTS reports_student_idx ON skilllens.reports (student_id);
+ALTER TABLE skilllens.reports ADD COLUMN IF NOT EXISTS hidden_from_student boolean NOT NULL DEFAULT false;
 
 CREATE TABLE IF NOT EXISTS skilllens.sessions (
   id uuid PRIMARY KEY,
