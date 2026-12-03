@@ -233,6 +233,18 @@ export function isScored(i: Interview): boolean {
   return i.status === "completed" && i.score !== null;
 }
 
+/**
+ * The attempt a competency card summarises. Normally the newest one. If the newest attempt was
+ * cancelled or missed, the card shows the newest completed attempt instead, and reports that a
+ * later interview didn't go ahead. `attempts` must be non-empty, newest first.
+ */
+export function cardAttempt(attempts: Interview[]): { shown: Interview; newerMissed: "cancelled" | "no_show" | null } {
+  const newest = attempts[0];
+  if (newest.status !== "cancelled" && newest.status !== "no_show") return { shown: newest, newerMissed: null };
+  const completed = attempts.find((a) => a.status === "completed");
+  return completed ? { shown: completed, newerMissed: newest.status } : { shown: newest, newerMissed: null };
+}
+
 /** Highest-scoring attempt; the more recent one wins a tie. */
 export function bestAttempt(attempts: Interview[]): Interview | undefined {
   let best: Interview | undefined;
