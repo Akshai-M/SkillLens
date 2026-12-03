@@ -4,7 +4,7 @@ import { BookOpen } from "lucide-react";
 import Link from "next/link";
 import { COMPETENCIES, type Competency } from "@/lib/competencies";
 import { formatDate } from "@/lib/report/fields";
-import { getAttempts, isCleared, isScored, type Interview, type StudentData } from "@/lib/report/parse";
+import { cardAttempt, getAttempts, isCleared, isScored, type Interview, type StudentData } from "@/lib/report/parse";
 import { useStoredReport } from "@/lib/report/store";
 import { ContentSkeleton } from "@/components/app-header";
 import { NoStoredData, RefetchBar } from "./refetch-bar";
@@ -73,8 +73,6 @@ export function CompetencyCards({ data, onOpen }: { data: StudentData; onOpen?: 
 
 function CompetencyCard({ competency, attempts, onOpen }: { competency: Competency; attempts: Interview[]; onOpen?: () => void }) {
   const count = attempts.length;
-  // Cards show the student's most recent attempt.
-  const latest = attempts[0];
 
   if (count === 0) {
     return (
@@ -92,7 +90,9 @@ function CompetencyCard({ competency, attempts, onOpen }: { competency: Competen
     );
   }
 
-  const scored = latest ? isScored(latest) : false;
+  // The newest attempt, or the newest completed one when a later interview was cancelled or missed.
+  const { shown: latest, newerMissed } = cardAttempt(attempts);
+  const scored = isScored(latest);
   const cleared = scored && isCleared(latest.clearance);
   const chips = scored ? topSkills(latest) : [];
   const pendingLabel =
@@ -122,7 +122,7 @@ function CompetencyCard({ competency, attempts, onOpen }: { competency: Competen
       <div className="mt-5 border-t border-line pt-5 sm:mt-6 sm:pt-6">
         <div className="flex flex-wrap items-end justify-between gap-x-4 gap-y-3">
           <div>
-            <p className="text-sm text-subtle">Latest score</p>
+            <p className="text-sm text-subtle">{newerMissed ? "Latest completed score" : "Latest score"}</p>
             {scored && latest.score != null ? (
               <p className="mt-1 flex items-baseline gap-1.5">
                 <span className="font-mono text-3xl font-semibold tabular-nums tracking-tight sm:text-4xl">{latest.score}</span>
@@ -157,6 +157,11 @@ function CompetencyCard({ competency, attempts, onOpen }: { competency: Competen
           {formatDate(latest.date)}
           {latest.time && `, ${latest.time}`}
         </p>
+        {newerMissed && (
+          <p className="mt-2 text-sm text-subtle">
+            {newerMissed === "no_show" ? "A later interview wasn't attended." : "A later interview was cancelled."} Open the report and use History to see every attempt.
+          </p>
+        )}
 
         {chips.length > 0 && (
           <ul className="mt-3 flex flex-wrap items-center gap-1.5 sm:mt-4 sm:gap-2">
