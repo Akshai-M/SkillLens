@@ -393,7 +393,7 @@ export const COMPETENCIES: Competency[] = [
  */
 export const EXTRA_SHEET_NAMES = ["AI&ML"];
 
-export const ALL_SHEET_NAMES = COMPETENCIES.flatMap((c) => c.sheets.map((s) => s.name));
+export const ALL_SHEET_NAMES = [...COMPETENCIES.flatMap((c) => c.sheets.map((s) => s.name)), ...EXTRA_SHEET_NAMES];
 
 export function getCompetency(slug: string): Competency {
   const c = COMPETENCIES.find((x) => x.slug === slug);
