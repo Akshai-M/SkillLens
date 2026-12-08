@@ -16,6 +16,7 @@ const BAR_COLOR: Record<string, string> = {
   dsa: "bg-blue-500",
   "backend-development": "bg-violet-500",
   "se-fundamentals": "bg-amber-500",
+  "ai-ml": "bg-rose-500",
 };
 
 const MAX_CHIPS = 3;
@@ -138,7 +139,7 @@ function CompetencyCard({ competency, attempts, onOpen }: { competency: Competen
           {scored && latest.clearance && (
             <div className="sm:text-right">
               <p className="text-sm text-subtle">Result</p>
-              <p className={`mt-1 font-semibold ${cleared ? "text-good" : "text-bad"}`}>
+              <p className="mt-1 font-semibold text-ink">
                 {cleared ? `Cleared${latest.level ? ` · ${latest.level}` : ""}` : "Not Cleared"}
               </p>
             </div>
