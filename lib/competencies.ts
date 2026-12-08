@@ -387,6 +387,12 @@ export const COMPETENCIES: Competency[] = [
   },
 ];
 
+/**
+ * Sheet tabs requested from the Apps Script without a competency card yet. The AI&ML tab's
+ * columns aren't configured, so its rows are fetched but not shown until a competency uses them.
+ */
+export const EXTRA_SHEET_NAMES = ["AI&ML"];
+
 export const ALL_SHEET_NAMES = COMPETENCIES.flatMap((c) => c.sheets.map((s) => s.name));
 
 export function getCompetency(slug: string): Competency {
