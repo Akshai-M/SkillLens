@@ -385,15 +385,30 @@ export const COMPETENCIES: Competency[] = [
       },
     ],
   },
+  {
+    // Placeholder config: the skill rubrics are still empty; the sheet's card text is shown instead.
+    slug: "ai-ml",
+    levels: ["L1", "L2", "L3", "L4"],
+    title: "AI&ML",
+    prepMaterialUrl: "https://docs.google.com/document/d/1UILKYDFz2Re1SgAgwWDZSsoezdNCAn2Q6A24LkYRsxE/edit?tab=t.0",
+    sheets: [
+      {
+        name: "AI&ML",
+        skills: [
+          { id: "project-explanation", title: "Project Explanation", column: "Project Explanation", rubric: {} },
+          { id: "technical-knowledge", title: "Technical knowledge", column: "Technical knowledge", rubric: {} },
+          { id: "coding-skills", title: "Coding skills", column: "Coding skills", rubric: {} },
+          { id: "communication", title: "Communication", column: "Communication", rubric: {} },
+          { id: "confidence", title: "Confidence", column: "Confidence", rubric: {} },
+          { id: "professionalism", title: "Professionalism", column: "Professionalism", rubric: {} },
+          { id: "industry-trends", title: "Industry trends", column: "Industry trends", rubric: {} },
+        ],
+      },
+    ],
+  },
 ];
 
-/**
- * Sheet tabs requested from the Apps Script without a competency card yet. The AI&ML tab's
- * columns aren't configured, so its rows are fetched but not shown until a competency uses them.
- */
-export const EXTRA_SHEET_NAMES = ["AI&ML"];
-
-export const ALL_SHEET_NAMES = [...COMPETENCIES.flatMap((c) => c.sheets.map((s) => s.name)), ...EXTRA_SHEET_NAMES];
+export const ALL_SHEET_NAMES = COMPETENCIES.flatMap((c) => c.sheets.map((s) => s.name));
 
 export function getCompetency(slug: string): Competency {
   const c = COMPETENCIES.find((x) => x.slug === slug);
