@@ -198,6 +198,7 @@ function CompetencyCard({ competency, attempts, onOpen }: { competency: Competen
 
 /** Link to the competency's interview preparation material (the doc shared before scheduling). */
 function PrepMaterialLink({ competency }: { competency: Competency }) {
+  if (!competency.prepMaterialUrl) return null;
   return (
     <a
       href={competency.prepMaterialUrl}
