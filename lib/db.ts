@@ -121,6 +121,50 @@ CREATE TABLE IF NOT EXISTS skilllens.logins (
   os text NOT NULL DEFAULT 'Other'
 );
 CREATE INDEX IF NOT EXISTS logins_occurred_idx ON skilllens.logins (occurred_at);
+
+-- Offline assessments synced from Topin. assessment_id is Topin's org_id / assessment_id.
+CREATE TABLE IF NOT EXISTS skilllens.offline_assessments (
+  assessment_id uuid PRIMARY KEY,
+  title text NOT NULL DEFAULT '',
+  total_score numeric,
+  sections jsonb NOT NULL DEFAULT '[]'
+);
+-- Exam day, so a student's attempts can be shown latest first.
+ALTER TABLE skilllens.offline_assessments ADD COLUMN IF NOT EXISTS exam_date date;
+
+-- One row per candidate per offline assessment (a student takes each assessment at most once).
+-- feedback_input: the attempted-but-not-full-marks questions the AI reads; raw_feedback: what it writes.
+CREATE TABLE IF NOT EXISTS skilllens.offline_attempts (
+  assessment_id uuid NOT NULL REFERENCES skilllens.offline_assessments(assessment_id),
+  candidate_id uuid NOT NULL,
+  email text NOT NULL,
+  name text NOT NULL DEFAULT '',
+  status text NOT NULL,
+  user_score numeric,
+  total_score numeric,
+  section_scores jsonb NOT NULL DEFAULT '[]',
+  feedback_input jsonb,
+  raw_feedback text,
+  PRIMARY KEY (assessment_id, candidate_id)
+);
+CREATE INDEX IF NOT EXISTS offline_attempts_email_idx ON skilllens.offline_attempts (email);
+
+-- One row per AI feedback call (regenerations and failed calls included), to track token usage and cost.
+CREATE TABLE IF NOT EXISTS skilllens.ai_usage (
+  id bigserial PRIMARY KEY,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  assessment_id uuid NOT NULL,
+  candidate_id uuid NOT NULL,
+  model text NOT NULL,
+  served_by text NOT NULL,
+  input_tokens integer NOT NULL,
+  output_tokens integer NOT NULL,
+  cache_write_tokens integer NOT NULL DEFAULT 0,
+  cache_read_tokens integer NOT NULL DEFAULT 0,
+  cost_usd numeric(10,6) NOT NULL,
+  stop_reason text
+);
+CREATE INDEX IF NOT EXISTS ai_usage_attempt_idx ON skilllens.ai_usage (assessment_id, candidate_id);
 `;
 
 async function connect(): Promise<Db> {
@@ -173,8 +217,19 @@ export function db(): Promise<Db> {
   });
   const promise = globalDb.__analyticsConn
     .then(async (d) => {
-      await d.exec(SCHEMA);
-      return d;
+      // ALTER TABLE takes a table lock even when IF NOT EXISTS makes it a no-op, so applying the
+      // schema while another process writes to the same tables can deadlock (Postgres 40P01 cancels
+      // this side; nothing is half-applied). Retry a few times with a short backoff.
+      for (let attempt = 0; ; attempt++) {
+        try {
+          await d.exec(SCHEMA);
+          return d;
+        } catch (error) {
+          const deadlock = (error as { code?: string })?.code === "40P01";
+          if (!deadlock || attempt >= 4) throw error;
+          await new Promise((r) => setTimeout(r, 500 * 2 ** attempt + Math.random() * 500));
+        }
+      }
     })
     .catch((error) => {
       globalDb.__analyticsReady = undefined;

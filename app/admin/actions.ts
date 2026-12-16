@@ -1,6 +1,7 @@
 "use server";
 
 import { redirect } from "next/navigation";
+import { fetchOfflineAttempts } from "@/lib/offline/student";
 import type { StudentData } from "@/lib/report/parse";
 import { adminAccountsConfigured, checkAdminCredentials, createAdminSession, destroyAdminSession, getAdminRole } from "@/lib/session";
 import { fetchAdminData, hasInterviews } from "@/lib/sheets";
@@ -30,8 +31,18 @@ export async function adminLookup(email: string): Promise<AdminLookupResult> {
   const clean = email.trim().toLowerCase();
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(clean)) return { error: "Enter a valid email address." };
   try {
-    const data = await fetchAdminData(clean);
-    return hasInterviews(data) ? { data } : { error: `No interviews found for ${clean}.` };
+    const [sheets, offline] = await Promise.all([
+      fetchAdminData(clean),
+      // Offline results come from our database; a problem there shouldn't hide the interviews.
+      fetchOfflineAttempts(clean).catch((error) => {
+        console.error("[offline] admin lookup failed", error);
+        return { attempts: [], name: "" };
+      }),
+    ]);
+    const data: StudentData = { ...sheets, name: sheets.name || offline.name, offline: offline.attempts };
+    return hasInterviews(data) || offline.attempts.length > 0
+      ? { data }
+      : { error: `No interviews or offline assessments found for ${clean}.` };
   } catch {
     return { error: "Couldn't reach the results service. Try again in a minute." };
   }

@@ -1,4 +1,5 @@
 import { CLEARANCE_TARGET_LEVEL, type Competency, type Rubric, type SheetDef } from "../competencies";
+import type { OfflineAttempt } from "../offline/competencies";
 import { matchKey, type AiDomain, type AiReport } from "./ai";
 import { field, interviewTimestamp, normalizeKey, num, timeMinutes, type SheetRow } from "./fields";
 
@@ -14,6 +15,8 @@ export type StudentData = {
   name: string;
   fetchedAt: number;
   sheets: Record<string, SheetRow[]>;
+  /** Offline assessments taken (Topin), newest first. Missing in copies stored before offline results existed. */
+  offline?: OfflineAttempt[];
 };
 
 export type SkillResult = {
