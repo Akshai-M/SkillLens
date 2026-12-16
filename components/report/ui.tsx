@@ -41,6 +41,15 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
+/** Accent colour of each competency's score bar (interview and offline cards). */
+export const BAR_COLOR: Record<string, string> = {
+  "frontend-development": "bg-emerald-500",
+  dsa: "bg-blue-500",
+  "backend-development": "bg-violet-500",
+  "se-fundamentals": "bg-amber-500",
+  "gen-ai": "bg-sky-500",
+};
+
 export type Tone = "good" | "warn" | "bad" | "muted";
 
 export const TONE_TEXT: Record<Tone, string> = { good: "text-good", warn: "text-warn", bad: "text-bad", muted: "text-subtle" };

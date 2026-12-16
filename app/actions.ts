@@ -4,6 +4,7 @@ import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import type { PublishedReport } from "@/lib/analytics/published";
 import { ensureStudent, recordLogin, recordPublishedReports } from "@/lib/analytics/record";
+import { fetchOfflineAttempts } from "@/lib/offline/student";
 import type { StudentData } from "@/lib/report/parse";
 import { createSession, destroySession, getSession } from "@/lib/session";
 import { fetchStudentBundle, hasInterviews } from "@/lib/sheets";
@@ -33,6 +34,28 @@ async function trackReports(studentId: string | undefined, reports: PublishedRep
   }
 }
 
+/**
+ * The student's offline assessment results, from the database. A database problem must not
+ * stop sign-in, so it's logged and the offline list is left empty.
+ */
+async function loadOffline(email: string): Promise<Awaited<ReturnType<typeof fetchOfflineAttempts>>> {
+  try {
+    return await fetchOfflineAttempts(email);
+  } catch (error) {
+    console.error("[offline] failed to load offline results", error);
+    return { attempts: [], name: "" };
+  }
+}
+
+/** Interview data from the sheets plus offline results; the name falls back to Topin's. */
+async function studentBundle(email: string): Promise<{ data: StudentData; reports: PublishedReport[] }> {
+  const [bundle, offline] = await Promise.all([fetchStudentBundle(email), loadOffline(email)]);
+  return {
+    data: { ...bundle.data, name: bundle.data.name || offline.name, offline: offline.attempts },
+    reports: bundle.reports,
+  };
+}
+
 export async function login(_prev: LoginState, formData: FormData): Promise<LoginState> {
   const identifier = String(formData.get("identifier") ?? "").trim();
   if (!identifier) return { error: "Enter your email address." };
@@ -45,15 +68,15 @@ export async function login(_prev: LoginState, formData: FormData): Promise<Logi
   let data: StudentData;
   let reports: PublishedReport[];
   try {
-    ({ data, reports } = await fetchStudentBundle(email));
+    ({ data, reports } = await studentBundle(email));
   } catch {
     await trackLogin(email, false, "service_unavailable");
     return { error: "We couldn't reach the results service. Please try again in a minute.", identifier };
   }
-  if (!hasInterviews(data)) {
+  if (!hasInterviews(data) && !data.offline?.length) {
     await trackLogin(email, false, "no_interview_found");
     return {
-      error: "No interview found for this email. Use the email you registered for the interview with.",
+      error: "No interview or offline assessment found for this email. Use the email you registered with.",
       identifier,
     };
   }
@@ -72,7 +95,7 @@ export async function refetchReport(): Promise<RefetchResult> {
   const session = await getSession();
   if (!session) return { signedOut: true };
   try {
-    const { data, reports } = await fetchStudentBundle(session.email);
+    const { data, reports } = await studentBundle(session.email);
     let studentId = session.id;
     if (!studentId) {
       try {

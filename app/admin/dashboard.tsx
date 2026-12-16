@@ -6,7 +6,10 @@ import { useState, useTransition } from "react";
 import { COMPETENCIES } from "@/lib/competencies";
 import { getAttempts, type StudentData } from "@/lib/report/parse";
 import { AttemptBrowser } from "@/components/report/attempt-browser";
-import { CompetencyCards } from "@/components/report/dashboard";
+import { CompetencyCards, DashboardTabs, defaultTab, type ResultTab } from "@/components/report/dashboard";
+import { OfflineCards } from "@/components/offline/offline-cards";
+import { OfflineAttemptView } from "@/components/offline/offline-report";
+import { getOfflineCompetency, offlineAttemptsFor } from "@/lib/offline/competencies";
 import { Icon } from "@/components/report/ui";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -20,6 +23,7 @@ export function AdminDashboard() {
   const [data, setData] = useState<StudentData | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [slug, setSlug] = useState<string | null>(null);
+  const [tab, setTab] = useState<ResultTab>("tr");
   const [pending, startTransition] = useTransition();
   const [actionsSlot, setActionsSlot] = useState<HTMLDivElement | null>(null);
 
@@ -34,9 +38,11 @@ export function AdminDashboard() {
         setData(null);
         return;
       }
-      setData(result.data ?? null);
-      // Start on the competency cards, the same page the student sees after signing in.
+      const next = result.data ?? null;
+      setData(next);
+      // Start on the same cards and tab the student sees after signing in.
       setSlug(null);
+      setTab(defaultTab(next));
     });
   };
 
@@ -44,8 +50,14 @@ export function AdminDashboard() {
     setSlug(next);
     window.scrollTo({ top: 0 });
   };
-  const current = data && slug ? COMPETENCIES.find((c) => c.slug === slug) : undefined;
+  const switchTab = (next: ResultTab) => {
+    setTab(next);
+    setSlug(null);
+  };
+  const current = data && slug && tab === "tr" ? COMPETENCIES.find((c) => c.slug === slug) : undefined;
   const attempts = data && current ? getAttempts(data, current) : [];
+  const offlineCurrent = data && slug && tab === "offline" ? getOfflineCompetency(slug) : undefined;
+  const offlineAttempts = data && offlineCurrent ? offlineAttemptsFor(data.offline, offlineCurrent.slug) : [];
 
   return (
     <div className="space-y-6">
@@ -84,7 +96,30 @@ export function AdminDashboard() {
             <p className="mt-1 break-all font-mono text-sm text-subtle">{data.email}</p>
           </div>
 
-          {current ? (
+          {offlineCurrent ? (
+            <div className="mt-6 space-y-6">
+              <div>
+                <button type="button" onClick={() => open(null)} className="no-print text-sm text-subtle hover:text-ink">
+                  ← All offline assessments
+                </button>
+                <p className="mt-2 text-sm font-medium text-subtle">{offlineCurrent.title} · Offline Assessment</p>
+              </div>
+              {offlineAttempts.length === 0 ? (
+                <section className="rounded-2xl border border-line bg-surface p-8 text-center">
+                  <p className="font-medium">No {offlineCurrent.title} offline assessment yet</p>
+                  <p className="mt-1 text-sm text-subtle">This student hasn&apos;t taken this assessment.</p>
+                </section>
+              ) : (
+                <OfflineAttemptView
+                  key={`${data.email}-offline-${offlineCurrent.slug}`}
+                  attempts={offlineAttempts}
+                  title={offlineCurrent.title}
+                  name={data.name || data.email}
+                  email={data.email}
+                />
+              )}
+            </div>
+          ) : current ? (
             // Same layout as the student's competency page, with admin-only details included.
             <div className="mt-6 space-y-6">
               <div className="flex flex-wrap items-end justify-between gap-3">
@@ -114,7 +149,10 @@ export function AdminDashboard() {
               )}
             </div>
           ) : (
-            <CompetencyCards data={data} onOpen={open} />
+            <>
+              <DashboardTabs active={tab} onSelect={switchTab} />
+              {tab === "offline" ? <OfflineCards attempts={data.offline} onOpen={open} /> : <CompetencyCards data={data} onOpen={open} />}
+            </>
           )}
         </div>
       )}

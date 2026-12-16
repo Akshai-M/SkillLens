@@ -2,43 +2,98 @@
 
 import { BookOpen } from "lucide-react";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { COMPETENCIES, type Competency } from "@/lib/competencies";
 import { formatDate } from "@/lib/report/fields";
 import { cardAttempt, getAttempts, isCleared, isScored, type Interview, type StudentData } from "@/lib/report/parse";
 import { useStoredReport } from "@/lib/report/store";
 import { ContentSkeleton } from "@/components/app-header";
+import { OfflineCards } from "@/components/offline/offline-cards";
 import { NoStoredData, RefetchBar } from "./refetch-bar";
-import { Icon } from "./ui";
-
-/** Accent colour of each competency's score bar. */
-const BAR_COLOR: Record<string, string> = {
-  "frontend-development": "bg-emerald-500",
-  dsa: "bg-blue-500",
-  "backend-development": "bg-violet-500",
-  "se-fundamentals": "bg-amber-500",
-};
+import { BAR_COLOR, Icon } from "./ui";
 
 const MAX_CHIPS = 3;
 
 const OPEN_REPORT_CLASS =
   "flex cursor-pointer items-center gap-2 text-sm font-medium after:absolute after:inset-0 after:rounded-2xl focus-visible:outline-none focus-visible:after:ring-2 focus-visible:after:ring-brand sm:text-base";
 
+export type ResultTab = "tr" | "offline";
+type Tab = ResultTab;
+
+const TABS: { id: Tab; label: string; intro: string }[] = [
+  { id: "offline", label: "Offline Assessment", intro: "Pick a competency to see your offline assessment results and feedback." },
+  { id: "tr", label: "Technical Round", intro: "Pick a competency to see your interview feedback." },
+];
+
+/** Offline comes first: students with offline results open on it, everyone else on Technical Round. */
+export function defaultTab(data: StudentData | null): Tab {
+  return data?.offline?.length ? "offline" : "tr";
+}
+
 export function Dashboard({ email, name }: { email: string; name: string }) {
   const data = useStoredReport(email);
+  const param = useSearchParams().get("tab");
   if (data === undefined) return <ContentSkeleton />;
+
+  const tab: Tab = param === "offline" || param === "tr" ? param : defaultTab(data);
 
   return (
     <>
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div className="min-w-0">
           <h1 className="break-words text-xl font-semibold tracking-tight sm:text-3xl">Hi {data?.name || name}</h1>
-          <p className="mt-1 text-sm text-subtle sm:text-base">Pick a competency to see your interview feedback.</p>
+          <p className="mt-1 text-sm text-subtle sm:text-base">{TABS.find((t) => t.id === tab)?.intro}</p>
         </div>
         {data && <RefetchBar fetchedAt={data.fetchedAt} />}
       </div>
 
-      {data === null ? <NoStoredData /> : <CompetencyCards data={data} />}
+      {data === null ? (
+        <NoStoredData />
+      ) : (
+        <>
+          <DashboardTabs active={tab} />
+          {tab === "offline" ? <OfflineCards attempts={data.offline} /> : <CompetencyCards data={data} />}
+        </>
+      )}
     </>
+  );
+}
+
+const TAB_CLASS = "flex-1 rounded-lg px-4 py-2 text-center text-sm font-medium transition sm:flex-none sm:px-5";
+const tabState = (active: boolean) => (active ? "bg-white text-ink shadow-sm ring-1 ring-line" : "text-subtle hover:text-ink");
+
+/**
+ * Switches between interview and offline results. For students the tab lives in the URL so Back
+ * returns to it; the admin passes `onSelect` to switch in place.
+ */
+export function DashboardTabs({ active, onSelect }: { active: Tab; onSelect?: (tab: Tab) => void }) {
+  return (
+    <nav aria-label="Result type" className="mt-6 flex gap-1 rounded-xl border border-line bg-slate-50 p-1 sm:mt-8 sm:inline-flex">
+      {TABS.map((t) =>
+        onSelect ? (
+          <button
+            key={t.id}
+            type="button"
+            onClick={() => onSelect(t.id)}
+            aria-pressed={active === t.id}
+            className={`${TAB_CLASS} ${tabState(active === t.id)}`}
+          >
+            {t.label}
+          </button>
+        ) : (
+          <Link
+            key={t.id}
+            href={t.id === "tr" ? "/?tab=tr" : "/?tab=offline"}
+            replace
+            scroll={false}
+            aria-current={active === t.id ? "page" : undefined}
+            className={`${TAB_CLASS} ${tabState(active === t.id)}`}
+          >
+            {t.label}
+          </Link>
+        ),
+      )}
+    </nav>
   );
 }
 
