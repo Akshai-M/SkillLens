@@ -67,6 +67,7 @@ function toMarkdown(weeks: AiWeek[], heading: string, done: string[], name: stri
     lines.push(`## Week ${w.week}: ${w.focus}`, "");
     if (w.target) lines.push(`**Target:** ${w.target}`, "");
     if (w.why) lines.push(`**Why it matters:** ${w.why}`, "");
+    if (w.learning?.length) lines.push("### Learning material", ...w.learning.map((l) => `- ${l.link ? `[${l.name}](${l.link})` : l.name}`), "");
     if (w.tasks.length) lines.push("### Tasks & daily drills", ...w.tasks.map((t, i) => `- [${done.includes(`${w.week}:${i}`) ? "x" : " "}] ${t}`), "");
     if (w.questions.length)
       lines.push(
@@ -82,7 +83,20 @@ function toMarkdown(weeks: AiWeek[], heading: string, done: string[], name: stri
 /** Ticked practice questions share the task store; their ids are prefixed so they never collide with tasks. */
 const questionId = (week: number, index: number) => `q:${week}:${index}`;
 
-export function PlanTab({ weeks, storageKey, subtitle, name }: { weeks: AiWeek[]; storageKey: string; subtitle: string; name: string }) {
+export function PlanTab({
+  weeks,
+  storageKey,
+  subtitle,
+  name,
+  title,
+}: {
+  weeks: AiWeek[];
+  storageKey: string;
+  subtitle: string;
+  name: string;
+  /** Overrides the default "Personalized N-Week Remediation Roadmap" heading. */
+  title?: string;
+}) {
   const { done, toggle, clear } = useDoneTasks(storageKey);
   const [confirmReset, setConfirmReset] = useState(false);
   // One combined progress figure for tasks and practice questions.
@@ -91,7 +105,7 @@ export function PlanTab({ weeks, storageKey, subtitle, name }: { weeks: AiWeek[]
   const total = validIds.length;
   const completed = doneValid.length;
   const pct = total ? Math.round((completed / total) * 100) : 0;
-  const heading = `Personalized ${weeks.length}-Week Remediation Roadmap`;
+  const heading = title ?? `Personalized ${weeks.length}-Week Remediation Roadmap`;
 
   const exportPlan = () => {
     const blob = new Blob([toMarkdown(weeks, heading, doneValid, name)], { type: "text/markdown;charset=utf-8" });
@@ -188,6 +202,34 @@ export function PlanTab({ weeks, storageKey, subtitle, name }: { weeks: AiWeek[]
                 <span className="font-semibold text-amber-900">Why this week is critical: </span>
                 {w.why}
               </p>
+            )}
+
+            {w.learning && w.learning.length > 0 && (
+              <div className="space-y-2">
+                <p className="text-xs font-semibold uppercase tracking-wider text-slate-700">Learning Material</p>
+                <ul className="space-y-2">
+                  {w.learning.map((l) => (
+                    <li key={l.link || l.name} className="flex items-center justify-between gap-3 rounded border border-line bg-white p-3">
+                      <span className="flex min-w-0 items-start gap-3 text-xs leading-relaxed text-slate-800 sm:text-sm">
+                        <Icon name="book" className="mt-0.5 size-4 shrink-0 text-subtle" />
+                        <span className="min-w-0 break-words">{l.name}</span>
+                      </span>
+                      {l.link && (
+                        <a
+                          href={l.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="group inline-flex shrink-0 items-center gap-1 text-xs font-semibold text-blue-600 hover:text-blue-700"
+                        >
+                          <span className="underline decoration-blue-600/60 underline-offset-2 group-hover:decoration-blue-700">Open course</span>
+                          <ExternalLink aria-hidden className="size-3.5 transition-transform group-hover:translate-x-0.5" />
+                          <span className="sr-only">(opens in a new tab)</span>
+                        </a>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </div>
             )}
 
             {w.tasks.length > 0 && (

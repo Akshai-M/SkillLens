@@ -1,0 +1,2702 @@
+[
+ {
+  "n": 1,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Duplicate Zeros",
+  "link": "https://learning.ccbp.in/question/44650f27-87cc-4eda-b206-eaa6d58ec9ed"
+ },
+ {
+  "n": 2,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Remove Duplicates from Sorted Array",
+  "link": "https://learning.ccbp.in/question/11587f65-e7bc-4c83-b60c-803604a73f8f"
+ },
+ {
+  "n": 3,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Check if an Array is Sorted",
+  "link": "https://learning.ccbp.in/question/15e3c68c-9062-4751-8d17-854458821f05"
+ },
+ {
+  "n": 4,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Second Largest Element",
+  "link": "https://learning.ccbp.in/question/4ee068d9-5cac-47dc-89c1-f4ac6ea9de32"
+ },
+ {
+  "n": 5,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Second Smallest Element",
+  "link": "https://learning.ccbp.in/question/cd5045a3-3c6d-464b-84aa-b2a971ead929"
+ },
+ {
+  "n": 6,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Majority Element",
+  "link": "https://learning.ccbp.in/question/d94c468e-8d2a-4f79-bb1d-52dd07e3b8a3"
+ },
+ {
+  "n": 7,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Move Zeros to the Front of an Array",
+  "link": "https://learning.ccbp.in/question/465643c3-4821-46d7-bc1b-129f6ccebb92"
+ },
+ {
+  "n": 8,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Remove Specific Element",
+  "link": "https://learning.ccbp.in/question/af308639-38c1-45b2-8b16-b577019cc8cb"
+ },
+ {
+  "n": 9,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Move Zeros to the End of an Array",
+  "link": "https://learning.ccbp.in/question/db40d23a-47d1-4403-892c-66ad827bee5a"
+ },
+ {
+  "n": 10,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Merge Two Sorted Array",
+  "link": "https://learning.ccbp.in/question/caed61d0-68ed-4b34-bd3d-99f7f56bc8a4"
+ },
+ {
+  "n": 11,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Pascal's Triangle",
+  "link": "https://learning.ccbp.in/question/10e43610-48cf-4e57-9df6-bf0653020c96"
+ },
+ {
+  "n": 12,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Pascal's Triangle II",
+  "link": "https://learning.ccbp.in/question/d9fdf7f8-ec72-4839-9d65-aff6e15e750b"
+ },
+ {
+  "n": 13,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Intersection of Two Sorted Arrays",
+  "link": "https://learning.ccbp.in/question/34d25569-55da-4de9-bde2-107637024792"
+ },
+ {
+  "n": 14,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Finding the Single Element in an Array",
+  "link": "https://learning.ccbp.in/question/748175bf-d760-4b39-abcf-7d53ef134599"
+ },
+ {
+  "n": 15,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Max Pair Sum in Subarrays",
+  "link": "https://learning.ccbp.in/question/22490431-1b05-4367-a528-d2fa0616c318"
+ },
+ {
+  "n": 16,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Finding the Missing Number in an Array",
+  "link": "https://learning.ccbp.in/question/26cd7c5d-81c2-487a-9cac-998d97133ac6"
+ },
+ {
+  "n": 17,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Maximum Consecutive Ones in an Array",
+  "link": "https://learning.ccbp.in/question/8f7ddfb8-8fdc-4c57-a06d-22d0b96663d1"
+ },
+ {
+  "n": 18,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Two Sum",
+  "link": "https://learning.ccbp.in/question/926ad9b1-d661-46a6-baa8-88f9ba92db17"
+ },
+ {
+  "n": 19,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Matrix Rotation Match",
+  "link": "https://learning.ccbp.in/question/e507eb05-ca6d-4d7f-b40e-d19c687fb52a"
+ },
+ {
+  "n": 20,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Largest Element",
+  "link": "https://learning.ccbp.in/question/5fe9e4d2-b33f-498c-a769-faa9a9ca4475"
+ },
+ {
+  "n": 21,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Smallest Number",
+  "link": "https://learning.ccbp.in/question/7c9dfa57-92a4-4f48-8609-a001344a6b6b"
+ },
+ {
+  "n": 22,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Left Rotate an Array by 1 Place",
+  "link": "https://learning.ccbp.in/question/365ba1c7-76c5-4b8e-b512-4865be439400"
+ },
+ {
+  "n": 23,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Find the Element K in the Array",
+  "link": "https://learning.ccbp.in/question/c10dc6b9-49b3-4c73-af81-cccb2a43034a"
+ },
+ {
+  "n": 24,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Is Element a Majority",
+  "link": "https://learning.ccbp.in/question/f0b8a5bf-2679-4d2e-a9b4-57ea56f9d6bc"
+ },
+ {
+  "n": 25,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Finding Dominant Elements in an Array",
+  "link": "https://learning.ccbp.in/question/2eb94593-f355-4b56-8335-30d392a30334"
+ },
+ {
+  "n": 26,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Intersection of Three Sorted Arrays",
+  "link": "https://learning.ccbp.in/question/6864c0b4-fcf0-441b-b363-eed89ffef27e"
+ },
+ {
+  "n": 27,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Maximize Share Profit",
+  "link": "https://learning.ccbp.in/question/6e42becb-950e-49cb-87c4-b5cbe7ba6fb1"
+ },
+ {
+  "n": 28,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Squares of an Ordered Array",
+  "link": "https://learning.ccbp.in/question/2a4c948f-d304-4db1-907c-2dba8ec896e5"
+ },
+ {
+  "n": 29,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Rotate Array Right and Left",
+  "link": "https://learning.ccbp.in/question/e173bc64-eae4-47d4-867a-cd0c1f364541"
+ },
+ {
+  "n": 30,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "BST",
+  "subtopic": "BST Operations",
+  "name": "Predecessor in BST",
+  "link": "https://learning.ccbp.in/question/43202f32-96cf-49a7-83ff-1bba0a5d53d3"
+ },
+ {
+  "n": 31,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "BST",
+  "subtopic": "BST Operations",
+  "name": "Successor in BST",
+  "link": "https://learning.ccbp.in/question/a3ab1a6c-9212-405e-8b98-ba7a1a5ce798"
+ },
+ {
+  "n": 32,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "BST",
+  "subtopic": "BST Operations",
+  "name": "Search in Binary Search Tree",
+  "link": "https://learning.ccbp.in/question/6f568a48-8500-45bc-a35e-dee0824ee2d8"
+ },
+ {
+  "n": 33,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "K-th Missing Number",
+  "link": "https://learning.ccbp.in/question/f53ec918-2bdd-4fcb-ba3b-7273a115ecd7"
+ },
+ {
+  "n": 34,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Minimum Rotations for Sorted Array",
+  "link": "https://learning.ccbp.in/question/28162f23-0f1f-408a-af63-d9815bfc4ee7"
+ },
+ {
+  "n": 35,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Search Insert Position",
+  "link": "https://learning.ccbp.in/question/79910f45-2a69-46db-a2b7-d2708f6a1225"
+ },
+ {
+  "n": 36,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Number of Occurrences",
+  "link": "https://learning.ccbp.in/question/6052e8bd-0b74-4df5-829e-3a747c8a06e2"
+ },
+ {
+  "n": 37,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Find Square root of N",
+  "link": "https://learning.ccbp.in/question/0be3356e-b3f6-4548-aa63-941cb0d3e9e2"
+ },
+ {
+  "n": 38,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Lower Bound",
+  "link": "https://learning.ccbp.in/question/52828fa6-553b-4e73-bc25-af2b0440fd56"
+ },
+ {
+  "n": 39,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Upper Bound",
+  "link": "https://learning.ccbp.in/question/d15ee9dd-5780-4097-a3c5-c954802e2b82"
+ },
+ {
+  "n": 40,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Find Single Element",
+  "link": "https://learning.ccbp.in/question/531a4bb7-09a3-4464-9d51-a4e54dfb872c"
+ },
+ {
+  "n": 41,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Row with Maximum 1's",
+  "link": "https://learning.ccbp.in/question/9a93e5c7-e00f-48b9-bb30-04cc4abf98a4"
+ },
+ {
+  "n": 42,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Binary Tree",
+  "subtopic": "Tree Traversals & Views",
+  "name": "Preorder Traversal",
+  "link": "https://learning.ccbp.in/question/fd12a4c0-dcc1-4d1b-83c7-a4558b37ea91"
+ },
+ {
+  "n": 43,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Binary Tree",
+  "subtopic": "Tree Traversals & Views",
+  "name": "Symmetric Binary Tree",
+  "link": "https://learning.ccbp.in/question/1e952346-5717-4f56-8ebc-38003105292b"
+ },
+ {
+  "n": 44,
+  "level": "L2",
+  "difficulty": "Medium",
+  "topic": "Hashing",
+  "subtopic": "Hash Table",
+  "name": "Rare Character Filter",
+  "link": "https://learning.ccbp.in/question/1b0fcde6-7392-483c-b1f2-7bce806b31b5"
+ },
+ {
+  "n": 45,
+  "level": "L2",
+  "difficulty": "Medium",
+  "topic": "Hashing",
+  "subtopic": "Hash Table",
+  "name": "Repeat Orders in Range",
+  "link": "https://learning.ccbp.in/question/3f43ad3d-443f-4900-813e-e81516bb764d"
+ },
+ {
+  "n": 46,
+  "level": "L2",
+  "difficulty": "Medium",
+  "topic": "Hashing",
+  "subtopic": "Hash Table",
+  "name": "Count Strong Middle Positions",
+  "link": "https://learning.ccbp.in/question/424dbcb4-a981-484f-9bc3-acb9a7d800ba"
+ },
+ {
+  "n": 47,
+  "level": "L2",
+  "difficulty": "Medium",
+  "topic": "Hashing",
+  "subtopic": "Hash Table",
+  "name": "Distinct Element Frequencies",
+  "link": "https://learning.ccbp.in/question/43b7ad9d-9878-44b5-9210-93cd76b7980d"
+ },
+ {
+  "n": 48,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Interview: Algorithm Analysis",
+  "subtopic": "Algorithm Analysis / Time-Space Complexity",
+  "name": "Time & space complexity of the optimal palindrome approach",
+  "link": "https://learning.ccbp.in/question/bf9bd36a-2134-47ad-a60a-6d04fed704f0"
+ },
+ {
+  "n": 49,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Interview: Bit Manipulation",
+  "subtopic": "Bit Manipulation / Basics",
+  "name": "Explain bit manipulation to a beginner",
+  "link": "https://learning.ccbp.in/question/4e99cfd2-9c95-4d75-8482-acc4d8551ff9"
+ },
+ {
+  "n": 50,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Interview: Bit Manipulation",
+  "subtopic": "Bit Manipulation / NOT Operation",
+  "name": "What is the NOT bitwise operation?",
+  "link": "https://learning.ccbp.in/question/e9ed3f14-6821-4bdb-9aee-15055efbfbde"
+ },
+ {
+  "n": 51,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Interview: Complexity Analysis",
+  "subtopic": "Complexity Analysis",
+  "name": "Time & space complexity for the sum=product solution",
+  "link": "https://learning.ccbp.in/question/ef8595d2-613f-4932-ab8e-e92aa3dafc39"
+ },
+ {
+  "n": 52,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Interview: Complexity Analysis",
+  "subtopic": "Complexity Analysis",
+  "name": "Time & space complexity of the palindrome conversion solution",
+  "link": "https://learning.ccbp.in/question/58f1b248-d36d-413e-b358-2ace78ab2f1c"
+ },
+ {
+  "n": 53,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Interview: Data Structures",
+  "subtopic": "Data Structures / Arrays",
+  "name": "What data structure did you use for the team formation problem?",
+  "link": "https://learning.ccbp.in/question/8e178565-7d37-4ed0-bd46-29af63569083"
+ },
+ {
+  "n": 54,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Interview: Time Complexity",
+  "subtopic": "Time Complexity / Brute Force",
+  "name": "Time complexity of the brute-force team formation approach",
+  "link": "https://learning.ccbp.in/question/dcf301a0-1305-4083-a1b6-c3a78ca15182"
+ },
+ {
+  "n": 55,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "subtopic": "Linked List",
+  "name": "Remove Sub list Occurrences from Linked List",
+  "link": "https://learning.ccbp.in/question/05364466-372f-42be-bca2-d10367e43333"
+ },
+ {
+  "n": 56,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "subtopic": "Linked List",
+  "name": "Generalized Fibonacci Sequence",
+  "link": "https://learning.ccbp.in/question/070ba156-3428-4045-b4aa-ac8c6bdcd80e"
+ },
+ {
+  "n": 57,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "subtopic": "Linked List",
+  "name": "Adding N Numbers",
+  "link": "https://learning.ccbp.in/question/0cd49729-aa0d-466e-8f12-7c894381e982"
+ },
+ {
+  "n": 58,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "subtopic": "Linked List",
+  "name": "Find Maximum to Right",
+  "link": "https://learning.ccbp.in/question/0d238397-43e5-4848-a1ea-f957198e3f5d"
+ },
+ {
+  "n": 59,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "subtopic": "Linked List",
+  "name": "Remove Loop in Linked List",
+  "link": "https://learning.ccbp.in/question/195da90a-5197-4a1f-88c5-41cd584073f5"
+ },
+ {
+  "n": 60,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Recursion",
+  "subtopic": "Subsequences & Recursion",
+  "name": "Printing Subsequences With Sum K",
+  "link": "https://learning.ccbp.in/question/899166ca-2753-44ea-8fee-96ab98976b64"
+ },
+ {
+  "n": 61,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Stacks & Queues",
+  "subtopic": "Stack",
+  "name": "Evaluate Reverse Task Sequence",
+  "link": "https://learning.ccbp.in/question/0275c86e-1165-4eff-8aaf-bec4b89fff4f"
+ },
+ {
+  "n": 62,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Stacks & Queues",
+  "subtopic": "Stack",
+  "name": "Convert Prefix to Postfix",
+  "link": "https://learning.ccbp.in/question/0c1d3e87-4af4-4c4c-996a-afa73a806bb0"
+ },
+ {
+  "n": 63,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Stacks & Queues",
+  "subtopic": "Stack",
+  "name": "Shrink to Source",
+  "link": "https://learning.ccbp.in/question/77b19167-3373-4f11-bac0-e9bd1313c748"
+ },
+ {
+  "n": 64,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Stacks & Queues",
+  "subtopic": "Stack",
+  "name": "Last Three",
+  "link": "https://learning.ccbp.in/question/8c0b1cdc-03e4-4e49-a3e3-7d60a867528e"
+ },
+ {
+  "n": 65,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Stacks & Queues",
+  "subtopic": "Queue",
+  "name": "Queue Reversal",
+  "link": "https://learning.ccbp.in/question/9082d7a8-afe3-452a-ab3d-dfdac5cde02b"
+ },
+ {
+  "n": 66,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Strings",
+  "subtopic": "String",
+  "name": "XOR Parity Triplets I",
+  "link": "https://learning.ccbp.in/question/07c0f3fb-4877-4527-8a1e-f2b4f3674e8b"
+ },
+ {
+  "n": 67,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Strings",
+  "subtopic": "String",
+  "name": "Determine Leap Year",
+  "link": "https://learning.ccbp.in/question/0f35260c-b2de-4e6b-b0f9-04fc557ebf61"
+ },
+ {
+  "n": 68,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Strings",
+  "subtopic": "String",
+  "name": "Visible People in a Line of People",
+  "link": "https://learning.ccbp.in/question/0fbb5a30-1601-4af8-887f-1123b9fd65fb"
+ },
+ {
+  "n": 69,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Strings",
+  "subtopic": "String",
+  "name": "Explore Paths in a Constrained DAG",
+  "link": "https://learning.ccbp.in/question/11727756-63ec-49b7-bc93-9bd044f18e9f"
+ },
+ {
+  "n": 70,
+  "level": "L2",
+  "difficulty": "Easy",
+  "topic": "Strings",
+  "subtopic": "String",
+  "name": "Minimum Operations To Make Array XOR k",
+  "link": "https://learning.ccbp.in/question/13dd1fcf-efba-4472-aa4b-822579dfaf06"
+ },
+ {
+  "n": 71,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Subarray Product Below K",
+  "link": "https://learning.ccbp.in/question/eda0bece-8569-43fc-9f61-b358823e2977"
+ },
+ {
+  "n": 72,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Union of Two Sorted Arrays",
+  "link": "https://learning.ccbp.in/question/587a2d2e-55f0-48b9-87b4-2e843f68cbcf"
+ },
+ {
+  "n": 73,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Left Rotate an Array by K Places",
+  "link": "https://learning.ccbp.in/question/9a59b058-931d-4ae5-a054-d146cff7b898"
+ },
+ {
+  "n": 74,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Missing and Repeating Elements",
+  "link": "https://learning.ccbp.in/question/122f7bb4-a3df-4106-ae94-4038eebbd5d6"
+ },
+ {
+  "n": 75,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Next Generation Grid",
+  "link": "https://learning.ccbp.in/question/1fe6b744-b9f9-4c03-a028-3e3034c75afc"
+ },
+ {
+  "n": 76,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Zero Fill Matrix",
+  "link": "https://learning.ccbp.in/question/204ba663-11c3-4e90-ae83-cd52d27ce649"
+ },
+ {
+  "n": 77,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Wiggle Subsequence",
+  "link": "https://learning.ccbp.in/question/5451f0a3-a18c-41e3-9ffa-ead4fc104ce7"
+ },
+ {
+  "n": 78,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Array Rearrangement",
+  "link": "https://learning.ccbp.in/question/ef23b140-3636-4223-9593-1a3c1b936488"
+ },
+ {
+  "n": 79,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Remove Duplicates II",
+  "link": "https://learning.ccbp.in/question/0cf8c1cd-4db2-4186-9a6b-56f111b72e49"
+ },
+ {
+  "n": 80,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Longest Consecutive Sequence",
+  "link": "https://learning.ccbp.in/question/7d1112fd-637e-4ca5-adf1-9feef63fa1bf"
+ },
+ {
+  "n": 81,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Three Consecutive Sum",
+  "link": "https://learning.ccbp.in/question/ce4fa58c-5008-4235-aafc-a931c3df0f24"
+ },
+ {
+  "n": 82,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Majority Element II",
+  "link": "https://learning.ccbp.in/question/b1693e68-4569-4024-9032-8e8aca2b0e63"
+ },
+ {
+  "n": 83,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Top K Frequent Elements",
+  "link": "https://learning.ccbp.in/question/b1ea5a8c-40e1-461e-9dfd-ef7098145cd9"
+ },
+ {
+  "n": 84,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Arrange Colors in Order",
+  "link": "https://learning.ccbp.in/question/34eb42b5-fa3f-488a-a979-f36c7f5c1556"
+ },
+ {
+  "n": 85,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Sort a Linked List",
+  "link": "https://learning.ccbp.in/question/5066c1c9-08db-4127-929c-67be328917c9"
+ },
+ {
+  "n": 86,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Four Sum II",
+  "link": "https://learning.ccbp.in/question/7c79c6f0-51a7-4bbb-8869-c271aa0defea"
+ },
+ {
+  "n": 87,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Four Sum",
+  "link": "https://learning.ccbp.in/question/b0dd170f-ded6-4d76-a6bb-376e47486ac9"
+ },
+ {
+  "n": 88,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Largest Subarray With Zero Sum",
+  "link": "https://learning.ccbp.in/question/1d95df54-e934-4cea-bc12-d1b36ae15497"
+ },
+ {
+  "n": 89,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Container With Most Water",
+  "link": "https://learning.ccbp.in/question/3a15b74f-b45d-40c5-887a-5d188d94fdc2"
+ },
+ {
+  "n": 90,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Subarray with given XOR",
+  "link": "https://learning.ccbp.in/question/46f1f5f2-fc8a-48ff-bc7a-e983ce0738c2"
+ },
+ {
+  "n": 91,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Merge Intervals",
+  "link": "https://learning.ccbp.in/question/6b5771ce-c7f0-449a-bda1-f0225458afc1"
+ },
+ {
+  "n": 92,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Maximum Subarray Product",
+  "link": "https://learning.ccbp.in/question/a0a2d61f-aa51-45a1-abb6-69eaf90dda3c"
+ },
+ {
+  "n": 93,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Longest Sub-Array of Positive Integers with Sum K",
+  "link": "https://learning.ccbp.in/question/269c0307-e6c1-4a3b-bf79-6902b207bc52"
+ },
+ {
+  "n": 94,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Count Subarrays with Bounded Maximum",
+  "link": "https://learning.ccbp.in/question/4ecd38f2-db16-4176-8d31-db17b89005e1"
+ },
+ {
+  "n": 95,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Find Key Elements",
+  "link": "https://learning.ccbp.in/question/26b8e6d6-e522-47c4-aa7f-e6b95a544355"
+ },
+ {
+  "n": 96,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Duplicate Finder",
+  "link": "https://learning.ccbp.in/question/2afc5705-296c-4483-bc74-5ed70e4599f1"
+ },
+ {
+  "n": 97,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Largest Subarray Sum",
+  "link": "https://learning.ccbp.in/question/30d5ce14-8819-4717-a685-75996b0367fd"
+ },
+ {
+  "n": 98,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Longest Sub-Array with Sum K",
+  "link": "https://learning.ccbp.in/question/1ed8894e-48fb-4207-a40c-0483a29c2cff"
+ },
+ {
+  "n": 99,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Three Sum Closest",
+  "link": "https://learning.ccbp.in/question/02a48b68-7639-4c11-8b56-868141b842f9"
+ },
+ {
+  "n": 100,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Three Sum",
+  "link": "https://learning.ccbp.in/question/530b93fe-310b-46fe-9f5a-4eafb3ea5519"
+ },
+ {
+  "n": 101,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Buy and Sell Stock - II",
+  "link": "https://learning.ccbp.in/question/616203b1-fa59-4974-9eef-1002a21327eb"
+ },
+ {
+  "n": 102,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Find the Next Permutation",
+  "link": "https://learning.ccbp.in/question/1cb26dd8-1fe2-4873-84b3-e602d8747ee9"
+ },
+ {
+  "n": 103,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Permutations",
+  "link": "https://learning.ccbp.in/question/2a4050a4-5875-4b67-9c7c-72fe61dae5f8"
+ },
+ {
+  "n": 104,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Two Sum II",
+  "link": "https://learning.ccbp.in/question/63b50a88-e7c7-4a58-a591-4d5827a66d47"
+ },
+ {
+  "n": 105,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Grid Rotation",
+  "link": "https://learning.ccbp.in/question/ba3c66c8-c837-4dbb-a586-dc756f4bb2d6"
+ },
+ {
+  "n": 106,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Spiral Matrix",
+  "link": "https://learning.ccbp.in/question/1722944d-d523-4fd4-a551-6e9ee17e67e7"
+ },
+ {
+  "n": 107,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Spiral Matrix II",
+  "link": "https://learning.ccbp.in/question/7d7b141b-2e84-4a66-8d0f-ded445dd05c3"
+ },
+ {
+  "n": 108,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Continuous Subarray Sum",
+  "link": "https://learning.ccbp.in/question/92529d62-ba86-45fc-88f8-0b21a60f5606"
+ },
+ {
+  "n": 109,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Count Subarrays with Target Sum",
+  "link": "https://learning.ccbp.in/question/ce213203-4283-4a72-9fb0-389bdaef58f3"
+ },
+ {
+  "n": 110,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Candy Box Maximum Sweetness",
+  "link": "https://learning.ccbp.in/question/de904329-a2ee-4914-ab6c-2bcd30b8aac4"
+ },
+ {
+  "n": 111,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Word Search in Matrix",
+  "link": "https://learning.ccbp.in/question/40bd9dee-2a00-423b-ba09-a1248276f3ed"
+ },
+ {
+  "n": 112,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "BST",
+  "subtopic": "BST Operations",
+  "name": "Deletion in Binary Search Tree",
+  "link": "https://learning.ccbp.in/question/02538296-f076-4a77-aa6c-a238dde6b611"
+ },
+ {
+  "n": 113,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "BST",
+  "subtopic": "BST Operations",
+  "name": "Validate a Binary Search Tree",
+  "link": "https://learning.ccbp.in/question/c300bc74-5479-4e4a-885c-3bd658c0c140"
+ },
+ {
+  "n": 114,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "BST",
+  "subtopic": "BST Operations",
+  "name": "Kth Smallest Element in BST",
+  "link": "https://learning.ccbp.in/question/1bcedade-fc61-4fe9-8fe5-af3eebb2cf30"
+ },
+ {
+  "n": 115,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "BST",
+  "subtopic": "BST Operations",
+  "name": "Insertion in Binary Search Tree",
+  "link": "https://learning.ccbp.in/question/f26cac35-0042-4e7b-b0d6-9480dac2aa5b"
+ },
+ {
+  "n": 116,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "BST",
+  "subtopic": "BST Operations",
+  "name": "Lowest Common Ancestor in BST",
+  "link": "https://learning.ccbp.in/question/0cce5b7a-c33b-4336-89c0-ea07e16de78f"
+ },
+ {
+  "n": 117,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "BST",
+  "subtopic": "BST Operations",
+  "name": "Merge Two BSTs",
+  "link": "https://learning.ccbp.in/question/f8cbf1c0-f358-490b-8266-221eda321fdd"
+ },
+ {
+  "n": 118,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Book Allocation",
+  "link": "https://learning.ccbp.in/question/02db9453-f416-439d-afe2-bbcad53bede0"
+ },
+ {
+  "n": 119,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Minimum Capacity to Transport Parcels",
+  "link": "https://learning.ccbp.in/question/23672106-566f-4ea1-9f5c-28e8c3cd4316"
+ },
+ {
+  "n": 120,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Painters Partition",
+  "link": "https://learning.ccbp.in/question/91a364e6-ebb5-416f-a890-c224970c0ec9"
+ },
+ {
+  "n": 121,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Aggressive Cows",
+  "link": "https://learning.ccbp.in/question/ddcdcddf-3a88-4f63-9b06-e59fbcf2b4a6"
+ },
+ {
+  "n": 122,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "K-th element of Two Arrays",
+  "link": "https://learning.ccbp.in/question/f9e582f8-f6de-4777-a321-91e095433f54"
+ },
+ {
+  "n": 123,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Find Minimum in Rotated Sorted Array",
+  "link": "https://learning.ccbp.in/question/49b70e38-d711-445e-81b2-5e111c1d52ee"
+ },
+ {
+  "n": 124,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Monkey Eating Bananas",
+  "link": "https://learning.ccbp.in/question/ba8c379d-2ca7-4dbb-b42f-0a3d0fba2afa"
+ },
+ {
+  "n": 125,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Find Nth root of M (N-th root)",
+  "link": "https://learning.ccbp.in/question/8f31a236-4852-4f34-9e20-a02614e59536"
+ },
+ {
+  "n": 126,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Bouquet Formation",
+  "link": "https://learning.ccbp.in/question/09e03aad-a632-4bea-b3e9-415e6df78076"
+ },
+ {
+  "n": 127,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Search Element in Rotated Sorted Array",
+  "link": "https://learning.ccbp.in/question/cf913137-5cda-450e-b060-7c472363a564"
+ },
+ {
+  "n": 128,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Ceil The Floor",
+  "link": "https://learning.ccbp.in/question/0ac88453-40ac-4009-a30f-bf783f3ff758"
+ },
+ {
+  "n": 129,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "First and Last Occurrence",
+  "link": "https://learning.ccbp.in/question/69ca197d-2b1f-4f9e-a195-c6c57138b39e"
+ },
+ {
+  "n": 130,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Search Element in Rotated Sorted Array II",
+  "link": "https://learning.ccbp.in/question/9cb4a991-e0aa-428a-8c22-771700a535ac"
+ },
+ {
+  "n": 131,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Find Peak Element",
+  "link": "https://learning.ccbp.in/question/d998706e-db49-48ed-8653-d11bdb35ab4e"
+ },
+ {
+  "n": 132,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Minimum Positive Divisor",
+  "link": "https://learning.ccbp.in/question/63190e53-a492-47bd-b895-59c1b1ab8efd"
+ },
+ {
+  "n": 133,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Search in a 2D Sorted Matrix",
+  "link": "https://learning.ccbp.in/question/20b2de78-30ec-45cd-9cbc-ac603799e37e"
+ },
+ {
+  "n": 134,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Minimum Time to Flatten Mountain",
+  "link": "https://learning.ccbp.in/question/54008e86-15d4-433f-b04a-9b6184517406"
+ },
+ {
+  "n": 135,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Find Peak Element II",
+  "link": "https://learning.ccbp.in/question/8b3ced61-5149-42c2-ab57-48ba6589b7c8"
+ },
+ {
+  "n": 136,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Search in a 2D Sorted Matrix II",
+  "link": "https://learning.ccbp.in/question/e5b0113e-2ae8-4f53-a2cd-65b76bb04a8c"
+ },
+ {
+  "n": 137,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Tree",
+  "subtopic": "Tree Traversals & Views",
+  "name": "Right View of Binary Tree",
+  "link": "https://learning.ccbp.in/question/6df35ccc-2d73-4f52-9fba-c73927cea045"
+ },
+ {
+  "n": 138,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Binary Tree",
+  "subtopic": "Tree Traversals & Views",
+  "name": "Lowest Common Ancestor of a Binary Tree",
+  "link": "https://learning.ccbp.in/question/1aa7f6cb-47a6-46d4-99c1-43038bf8147e"
+ },
+ {
+  "n": 139,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Dynamic Programming",
+  "name": "Remove Duplicates From Sorted Linked List",
+  "link": "https://learning.ccbp.in/question/07035579-ef9d-41ad-8895-669154a784fa"
+ },
+ {
+  "n": 140,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Dynamic Programming",
+  "name": "Robot Energy Paths in a Factory",
+  "link": "https://learning.ccbp.in/question/0d771b72-4bea-49b3-abd9-e886a334a0c8"
+ },
+ {
+  "n": 141,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Dynamic Programming",
+  "name": "Count Longest Increasing Subsequences",
+  "link": "https://learning.ccbp.in/question/108716cd-6bab-4398-a674-d8b05891dcc2"
+ },
+ {
+  "n": 142,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Dynamic Programming",
+  "name": "Count Values With Distinct Digits",
+  "link": "https://learning.ccbp.in/question/15a1d2f3-4829-4159-934b-ab7c719d676c"
+ },
+ {
+  "n": 143,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Dynamic Programming",
+  "name": "Minimum Cut Cost",
+  "link": "https://learning.ccbp.in/question/1789db45-09be-4a58-9e4d-85996e9d108e"
+ },
+ {
+  "n": 144,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Dynamic Programming",
+  "name": "Lexicographical Word Challenge",
+  "link": "https://learning.ccbp.in/question/187bca2b-fb4c-4d07-9ec2-fd614ac04148"
+ },
+ {
+  "n": 145,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Dynamic Programming",
+  "name": "Next Greater Element Lookup",
+  "link": "https://learning.ccbp.in/question/187e2e3a-439d-4841-9a8f-0f2b6fd506b4"
+ },
+ {
+  "n": 146,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Dynamic Programming",
+  "name": "Reverse a Doubly Linked List",
+  "link": "https://learning.ccbp.in/question/1c6786c5-6a6f-4980-960d-903d8c1f0580"
+ },
+ {
+  "n": 147,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Matrix, Dynamic Programming",
+  "name": "Synchronize System",
+  "link": "https://learning.ccbp.in/question/1d252883-ca12-4c13-acb5-98a487f62482"
+ },
+ {
+  "n": 148,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Array, Dynamic Programming",
+  "name": "Fibonacci Array Transformation",
+  "link": "https://learning.ccbp.in/question/30e418bf-de20-4bb8-a60c-cbefb9d2c6f1"
+ },
+ {
+  "n": 149,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Math, Dynamic Programming",
+  "name": "Odd Sum Subsequences",
+  "link": "https://learning.ccbp.in/question/34b91a3b-9ed1-495e-a3f3-9f06ac951434"
+ },
+ {
+  "n": 150,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Dynamic Programming",
+  "name": "Count Unique Visitor Segments",
+  "link": "https://learning.ccbp.in/question/36c9b920-65c9-454c-88e7-5e22b8d2bdf5"
+ },
+ {
+  "n": 151,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Dynamic Programming",
+  "name": "Innovative Ventures",
+  "link": "https://learning.ccbp.in/question/3a6c38f9-0191-46b9-a942-d28d0e58bcc5"
+ },
+ {
+  "n": 152,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Dynamic Programming",
+  "name": "Scoreboard After Each Round",
+  "link": "https://learning.ccbp.in/question/50aa9c42-5c58-4ed2-bbc4-c7b62a233a12"
+ },
+ {
+  "n": 153,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Dynamic Programming",
+  "name": "Snap Streak",
+  "link": "https://learning.ccbp.in/question/5246da6c-4fb9-41a8-884b-4568a4092d26"
+ },
+ {
+  "n": 154,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Dynamic Programming",
+  "name": "Bounding Box for Black Pixels",
+  "link": "https://learning.ccbp.in/question/55b07687-c95a-41d9-babd-6917ba1e0862"
+ },
+ {
+  "n": 155,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Dynamic Programming",
+  "name": "Finding Pairs with Given Sum in a DLL",
+  "link": "https://learning.ccbp.in/question/5c53ddc1-0e79-4649-899e-cb438b3a829e"
+ },
+ {
+  "n": 156,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Array, Dynamic Programming",
+  "name": "Count of Good Subsets with Distinct Prime Products",
+  "link": "https://learning.ccbp.in/question/61f2cd6e-706a-479e-850d-14b938de7a08"
+ },
+ {
+  "n": 157,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Dynamic Programming",
+  "name": "Comparing Leaf Sequences of Binary Trees",
+  "link": "https://learning.ccbp.in/question/65be8a55-7cfd-4f17-8a9b-2c97f7d44acf"
+ },
+ {
+  "n": 158,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Array, Dynamic Programming",
+  "name": "Triplicate Anomaly Detection",
+  "link": "https://learning.ccbp.in/question/706f4ceb-49e8-49a3-bca3-0f24be658a8f"
+ },
+ {
+  "n": 159,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Array, Dynamic Programming",
+  "name": "Three Prime",
+  "link": "https://learning.ccbp.in/question/74e3a186-bf26-4f62-a1ee-7cc9a94b9277"
+ },
+ {
+  "n": 160,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Dynamic Programming",
+  "subtopic": "Array, Dynamic Programming",
+  "name": "Cycle Detection In Linked List II",
+  "link": "https://learning.ccbp.in/question/7534b948-1b68-4036-85de-509f02e67666"
+ },
+ {
+  "n": 161,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Tree, Binary Tree, Breadth-First Search",
+  "name": "Bottom-up Level Order Traversal",
+  "link": "https://learning.ccbp.in/question/3af72133-6f84-4c9e-8ea2-4bc1f27d0675"
+ },
+ {
+  "n": 162,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Breadth-First Search",
+  "name": "Minimum Cost String Assembly",
+  "link": "https://learning.ccbp.in/question/3c09b46f-540b-41c9-9d9d-8b70abffa6c3"
+ },
+ {
+  "n": 163,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Matrix, Breadth-First Search",
+  "name": "Recursive Mirror Image Array",
+  "link": "https://learning.ccbp.in/question/3da8ae05-87b9-47be-9d18-322740463ac0"
+ },
+ {
+  "n": 164,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Breadth-First Search",
+  "name": "Word Transformation Sequence",
+  "link": "https://learning.ccbp.in/question/5b4995b9-a450-460c-b73c-06954a1b1459"
+ },
+ {
+  "n": 165,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Array, Breadth-First Search",
+  "name": "Minimum Dice Rolls",
+  "link": "https://learning.ccbp.in/question/6e36f964-749d-4955-8711-3aa6672b277f"
+ },
+ {
+  "n": 166,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Array, Breadth-First Search",
+  "name": "Maximum Zero-AND Start",
+  "link": "https://learning.ccbp.in/question/7aa75866-463a-4814-92e8-602f05acdc2e"
+ },
+ {
+  "n": 167,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Matrix, Recursion, Depth-First Search",
+  "name": "Maximum Fish Count in a Grid",
+  "link": "https://learning.ccbp.in/question/7dc6d953-a131-49c5-9b26-c4f9e2c30974"
+ },
+ {
+  "n": 168,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Breadth-First Search",
+  "name": "Delete Kth Node from Middle in Linked List",
+  "link": "https://learning.ccbp.in/question/a806774a-dcc0-4d1c-a14a-3cb2d86ebe5a"
+ },
+ {
+  "n": 169,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Matrix, Breadth-First Search",
+  "name": "Building a Valid Path with Minimum Modifications",
+  "link": "https://learning.ccbp.in/question/ae501d34-c4e1-46c9-9070-ca0cc5be0bc8"
+ },
+ {
+  "n": 170,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Matrix, Recursion, Tree",
+  "name": "Quad-Tree Construction from Binary Grid",
+  "link": "https://learning.ccbp.in/question/cc33f66c-b4ec-4a0f-899d-1d8bda16a6c0"
+ },
+ {
+  "n": 171,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Tree, Depth-First Search",
+  "name": "Tree Diameter Endpoints",
+  "link": "https://learning.ccbp.in/question/cc836ef6-7d2f-4a7d-88e4-53af576ca0e4"
+ },
+ {
+  "n": 172,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Breadth-First Search",
+  "name": "Selective Group Reversal in DLL",
+  "link": "https://learning.ccbp.in/question/d53a2e53-711a-4bf0-9883-a678afbbc99c"
+ },
+ {
+  "n": 173,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Breadth-First Search",
+  "name": "Nth Tribonacci Number",
+  "link": "https://learning.ccbp.in/question/fd74d3ff-216f-4150-924c-8a9ede4547bd"
+ },
+ {
+  "n": 174,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Breadth-First Search",
+  "name": "Canonical Path Simplifier",
+  "link": "https://learning.ccbp.in/question/fefbc979-b400-43e5-a85b-e478ecc52dda"
+ },
+ {
+  "n": 175,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Depth-First Search",
+  "name": "Deque Operations",
+  "link": "https://learning.ccbp.in/question/57e1254c-1da1-45b6-b5ba-d7656088fecc"
+ },
+ {
+  "n": 176,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Depth-First Search",
+  "name": "Longest Valid Prefix Word",
+  "link": "https://learning.ccbp.in/question/5bdce0f6-77b1-45ce-b4b6-537c57e6a7a0"
+ },
+ {
+  "n": 177,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Array, Depth-First Search",
+  "name": "Number Of Islands",
+  "link": "https://learning.ccbp.in/question/b3c111d5-abb5-4580-bf49-ab3cbd3e000f"
+ },
+ {
+  "n": 178,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Graphs",
+  "subtopic": "Matrix, Depth-First Search",
+  "name": "Maze Code Finder",
+  "link": "https://learning.ccbp.in/question/0101f608-ca94-4eeb-9ad3-b760abca0827"
+ },
+ {
+  "n": 179,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Graphs",
+  "subtopic": "Graph",
+  "name": "The Luminary at the Conference",
+  "link": "https://learning.ccbp.in/question/0179f157-c211-4dcc-b01a-731141f3c655"
+ },
+ {
+  "n": 180,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Graphs",
+  "subtopic": "Graph",
+  "name": "Find Triplets with Target Sum in a DLL",
+  "link": "https://learning.ccbp.in/question/2419f7ae-d61e-44ea-a20d-a30d3aecabf2"
+ },
+ {
+  "n": 181,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Graphs",
+  "subtopic": "Graph",
+  "name": "Smallest Interval Covering Elements from K Streams",
+  "link": "https://learning.ccbp.in/question/247e9267-0826-41ad-956f-8f3d965a9723"
+ },
+ {
+  "n": 182,
+  "level": "L3",
+  "difficulty": "Hard",
+  "topic": "Graphs",
+  "subtopic": "Array, Graph",
+  "name": "Farthest Distinct Tags I",
+  "link": "https://learning.ccbp.in/question/6d2a6184-db3b-4c9a-9afb-d664f9761ab5"
+ },
+ {
+  "n": 183,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Greedy & Intervals",
+  "subtopic": "Array, Greedy",
+  "name": "Contest Author",
+  "link": "https://learning.ccbp.in/question/06bff510-7ea4-4d1b-9083-24c23e3a9a07"
+ },
+ {
+  "n": 184,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Greedy & Intervals",
+  "subtopic": "Greedy",
+  "name": "Skill Matched Reward Maximization",
+  "link": "https://learning.ccbp.in/question/11855334-79e3-4148-92eb-2f4fb42edba7"
+ },
+ {
+  "n": 185,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Greedy & Intervals",
+  "subtopic": "Greedy",
+  "name": "Convert Postfix to Prefix",
+  "link": "https://learning.ccbp.in/question/135410ca-a5b8-4856-92d6-073fc167e149"
+ },
+ {
+  "n": 186,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Greedy & Intervals",
+  "subtopic": "Greedy",
+  "name": "Form the Most Valuable Words",
+  "link": "https://learning.ccbp.in/question/17a8e3eb-17b3-4779-97ce-84931cc670fd"
+ },
+ {
+  "n": 187,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Greedy & Intervals",
+  "subtopic": "Array, Math, Greedy",
+  "name": "Maximum Items in Container",
+  "link": "https://learning.ccbp.in/question/18c0b560-37f7-4554-8ba6-c65373e16009"
+ },
+ {
+  "n": 188,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Greedy & Intervals",
+  "subtopic": "Greedy",
+  "name": "Maximum Color Frequency in a Directed Graph Path",
+  "link": "https://learning.ccbp.in/question/2523dc6c-be48-4235-a400-2e31ae0b48d0"
+ },
+ {
+  "n": 189,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Greedy & Intervals",
+  "subtopic": "Greedy",
+  "name": "Fractional Knapsack Value",
+  "link": "https://learning.ccbp.in/question/27b3847a-32ff-46e4-b355-db1d25cffbc5"
+ },
+ {
+  "n": 190,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Greedy & Intervals",
+  "subtopic": "Greedy",
+  "name": "Match Customers with Experts",
+  "link": "https://learning.ccbp.in/question/27e950f6-7ae5-4c37-9e12-683594594d8f"
+ },
+ {
+  "n": 191,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Heaps",
+  "subtopic": "Array, Heap (Priority Queue)",
+  "name": "Prefix-Safe Selection",
+  "link": "https://learning.ccbp.in/question/6fb08dd0-6bce-4ad1-8254-3de7ba80c446"
+ },
+ {
+  "n": 192,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Heaps",
+  "subtopic": "Heap (Priority Queue)",
+  "name": "Recursive Power Calculation",
+  "link": "https://learning.ccbp.in/question/7e59ee86-a2d8-48f1-a98d-be815e81a0b2"
+ },
+ {
+  "n": 193,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Heaps",
+  "subtopic": "Array, Heap (Priority Queue)",
+  "name": "Merge K Sorted Arrays",
+  "link": "https://learning.ccbp.in/question/7eea8e71-5f06-4bf3-964d-d00d2ae4d9f1"
+ },
+ {
+  "n": 194,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Heaps",
+  "subtopic": "Heap (Priority Queue)",
+  "name": "Robot's Circuit Journey",
+  "link": "https://learning.ccbp.in/question/9b9d8797-54d9-44cb-9e1e-ebe90da0afec"
+ },
+ {
+  "n": 195,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Heaps",
+  "subtopic": "Array, Heap (Priority Queue)",
+  "name": "Remove Nodes From Linked List",
+  "link": "https://learning.ccbp.in/question/a1232550-a04a-4b7c-b3cd-89cb0cf4f71f"
+ },
+ {
+  "n": 196,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Heaps",
+  "subtopic": "Heap (Priority Queue)",
+  "name": "Smash the Stones",
+  "link": "https://learning.ccbp.in/question/bf664df7-7666-473f-8535-d6f5409dca64"
+ },
+ {
+  "n": 197,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Heaps",
+  "subtopic": "Heap (Priority Queue)",
+  "name": "Song Duration Partition",
+  "link": "https://learning.ccbp.in/question/d199973f-94c5-40d6-9e8b-0f0c30e364fb"
+ },
+ {
+  "n": 198,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Heaps",
+  "subtopic": "Heap (Priority Queue)",
+  "name": "Add 1 to linked list",
+  "link": "https://learning.ccbp.in/question/3cd4408a-5d1e-4da1-be25-d67f5ada9e87"
+ },
+ {
+  "n": 199,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Algorithm Analysis",
+  "subtopic": "Algorithm Analysis / Time Complexity",
+  "name": "Time complexity of your team formation solution?",
+  "link": "https://learning.ccbp.in/question/8c0e3abd-cb37-4749-b59d-106d65a1442f"
+ },
+ {
+  "n": 200,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Algorithm Analysis",
+  "subtopic": "Algorithm Analysis / Time Complexity",
+  "name": "Time complexity of your candy-problem solution?",
+  "link": "https://learning.ccbp.in/question/7294f544-4463-42dd-b884-55aa7ce5d12e"
+ },
+ {
+  "n": 201,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Algorithm Analysis",
+  "subtopic": "Algorithm Analysis / Brute Force",
+  "name": "Brute-force approach to solve this programmatically?",
+  "link": "https://learning.ccbp.in/question/91365fcc-5cb2-4f67-9d66-d428029f9c19"
+ },
+ {
+  "n": 202,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Algorithm Optimization",
+  "subtopic": "Algorithm Optimization / Pair Sum",
+  "name": "Any possibilities to make your solution more efficient?",
+  "link": "https://learning.ccbp.in/question/2821f636-27f7-4ed7-8d6e-f3aa64cbf565"
+ },
+ {
+  "n": 203,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Array Operations",
+  "subtopic": "Array Operations / Min-Max",
+  "name": "Take one example and explain the min-max operations problem and your solution",
+  "link": "https://learning.ccbp.in/question/b7fa554f-a80e-4c67-aaea-46ebe34c62c3"
+ },
+ {
+  "n": 204,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Array Pairs",
+  "subtopic": "Array Pairs / Power of Two Check",
+  "name": "Count pairs (i<j) where a[i]+a[j] is a power of 2 — implement",
+  "link": "https://learning.ccbp.in/question/13e21a43-f7c2-450b-b5fb-490c06da0ff7"
+ },
+ {
+  "n": 205,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Array Problems",
+  "subtopic": "Array Problems / Brute Force",
+  "name": "Describe the brute-force solution without extra data structures",
+  "link": "https://learning.ccbp.in/question/53b1e92b-3cc6-48b2-a09c-47dc2e6f36e6"
+ },
+ {
+  "n": 206,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Array Problems",
+  "subtopic": "Array Problems / Two Pointer",
+  "name": "How do you plan to solve the candy problem?",
+  "link": "https://learning.ccbp.in/question/cfaf0122-4305-4a33-a2bb-e6f469c3786e"
+ },
+ {
+  "n": 207,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Array Problems",
+  "subtopic": "Array Problems / Pair Sum Optimization",
+  "name": "Count pairs (i,j) where a[i]+a[j] is a power of 2 — explain approach",
+  "link": "https://learning.ccbp.in/question/e8fe7d4b-d991-4852-ac28-725598034e8a"
+ },
+ {
+  "n": 208,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Array Problems",
+  "subtopic": "Array Problems / Team Formation",
+  "name": "Team formation with pair-sum S — brief the problem and approach",
+  "link": "https://learning.ccbp.in/question/0c975a11-1901-46f7-8d0e-6c4293ac22cd"
+ },
+ {
+  "n": 209,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Array Problems",
+  "subtopic": "Array Problems / Majority Element",
+  "name": "Discuss a recent LeetCode problem you solved (majority element)",
+  "link": "https://learning.ccbp.in/question/bce81f3d-6e70-456e-afd4-923ebade335a"
+ },
+ {
+  "n": 210,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Array Problems",
+  "subtopic": "Array Problems / Trapping Water Extension",
+  "name": "Explain the maximum water trap problem you solved and its extension",
+  "link": "https://learning.ccbp.in/question/0161a95b-4c99-478b-865e-de25488f6b68"
+ },
+ {
+  "n": 211,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Array Problems",
+  "subtopic": "Array Problems / Brute Force",
+  "name": "Brute-force approach for this problem?",
+  "link": "https://learning.ccbp.in/question/00413385-c76c-4a7f-8d61-bc708a6b0dcc"
+ },
+ {
+  "n": 212,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Arrays",
+  "subtopic": "Arrays / Pair Sum Optimization",
+  "name": "Team formation: choose total weight S to maximise pairs whose combined weight equals S — explain approach",
+  "link": "https://learning.ccbp.in/question/5d2695b5-536a-4e85-bc0e-b2f1b692f4f2"
+ },
+ {
+  "n": 213,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Bit Manipulation",
+  "subtopic": "Bit Manipulation / Bitwise Operations",
+  "name": "Explain AND, OR and XOR bitwise operations",
+  "link": "https://learning.ccbp.in/question/a37f1ebe-9cd9-4057-aed9-80a6df33c280"
+ },
+ {
+  "n": 214,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Bit Manipulation",
+  "subtopic": "Bit Manipulation / XOR Application",
+  "name": "Give an example where XOR is useful",
+  "link": "https://learning.ccbp.in/question/6b6e3cd1-e55e-4b71-99c0-0f0cbcb012ec"
+ },
+ {
+  "n": 215,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Bit Manipulation",
+  "subtopic": "Bit Manipulation / Power of Two",
+  "name": "Why 32 as the upper limit for powers of 2 in your code?",
+  "link": "https://learning.ccbp.in/question/acbff709-3e3b-42e5-8fcf-4588622dd64b"
+ },
+ {
+  "n": 216,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Bit Manipulation",
+  "subtopic": "Bit Manipulation / Basic Concepts",
+  "name": "Explain bit manipulation basics to a beginner",
+  "link": "https://learning.ccbp.in/question/fdd9f499-4742-4066-ba32-e919eaa86567"
+ },
+ {
+  "n": 217,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Combinatorics",
+  "subtopic": "Combinatorics / Combination Formula",
+  "name": "How did you derive the k*(k-1)/2 pair-count formula?",
+  "link": "https://learning.ccbp.in/question/334add2a-1a44-4555-a0a1-9277d4c578f5"
+ },
+ {
+  "n": 218,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Complexity Analysis",
+  "subtopic": "Complexity Analysis",
+  "name": "Time & space complexity of your approach?",
+  "link": "https://learning.ccbp.in/question/cfc3b9b8-a23d-450e-ab77-0071035026de"
+ },
+ {
+  "n": 219,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Complexity Analysis",
+  "subtopic": "Complexity Analysis",
+  "name": "Complexity of the brute-force approach",
+  "link": "https://learning.ccbp.in/question/c00b3a7a-8fb9-4ed2-a23b-bff04eb4716a"
+ },
+ {
+  "n": 220,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Complexity Analysis",
+  "subtopic": "Complexity Analysis",
+  "name": "Complexity of the optimal approach using maps",
+  "link": "https://learning.ccbp.in/question/c6c56992-1807-45d3-9ed1-189cf9a24531"
+ },
+ {
+  "n": 221,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Hashing",
+  "subtopic": "Hashing / Frequency Counting",
+  "name": "Why do you have to use a HashMap here?",
+  "link": "https://learning.ccbp.in/question/9cce6a95-6fb9-4767-9e9b-b2c3b1caa1e3"
+ },
+ {
+  "n": 222,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Hashing",
+  "subtopic": "Hashing / Frequency Map",
+  "name": "Optimise the power-of-2 pair count beyond brute force (frequency map)",
+  "link": "https://learning.ccbp.in/question/25986223-7033-4363-86e1-78e977f346b1"
+ },
+ {
+  "n": 223,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Hashing",
+  "subtopic": "Hashing / Data Retrieval",
+  "name": "Explain hashing in detail with real-life examples (teaching style)",
+  "link": "https://learning.ccbp.in/question/e61b555c-0bdb-4a6d-a76b-0957d9c73cfe"
+ },
+ {
+  "n": 224,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Hashing",
+  "subtopic": "Hashing / Hash Function",
+  "name": "Explain the concept of hashing to a beginner",
+  "link": "https://learning.ccbp.in/question/916abde7-e0d9-4be8-abc5-21884d2b1312"
+ },
+ {
+  "n": 225,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Hashing",
+  "subtopic": "Hashing / Search Optimization",
+  "name": "Why do we need hashing and how does it reduce search time?",
+  "link": "https://learning.ccbp.in/question/a27e9911-f312-41ae-b7d5-21a96edaf7ed"
+ },
+ {
+  "n": 226,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: Mathematical Optimization",
+  "subtopic": "Mathematical Optimization / Equation Solving",
+  "name": "Why only count twos and zeros for the sum=product problem?",
+  "link": "https://learning.ccbp.in/question/11d49b78-d0db-45d9-9f39-a4b96abd5025"
+ },
+ {
+  "n": 227,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: String Manipulation",
+  "subtopic": "String Manipulation / Palindrome Check",
+  "name": "String with swaps only at alternate indices — can it become a palindrome?",
+  "link": "https://learning.ccbp.in/question/2ced069b-f365-447e-820f-6cbe6bd17279"
+ },
+ {
+  "n": 228,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: String Manipulation",
+  "subtopic": "String Manipulation / Brute Force",
+  "name": "Brute-force approach for the alternate-swap palindrome problem",
+  "link": "https://learning.ccbp.in/question/db6766b2-c9bd-41d2-bdaa-3a980b0ac558"
+ },
+ {
+  "n": 229,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: String Manipulation",
+  "subtopic": "String Manipulation / Frequency Array",
+  "name": "Implement the optimal palindrome solution using frequency arrays",
+  "link": "https://learning.ccbp.in/question/858b78d3-3aa5-42a6-9e6f-061bdb813566"
+ },
+ {
+  "n": 230,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Interview: String Problems",
+  "subtopic": "String Problems / Brute Force",
+  "name": "Brute force for the i,i+2 swap palindrome problem",
+  "link": "https://learning.ccbp.in/question/5716ab27-b5ad-4367-8318-fe131397840c"
+ },
+ {
+  "n": 231,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "subtopic": "Linked List",
+  "name": "Move-to-Front Cards",
+  "link": "https://learning.ccbp.in/question/19728154-e871-4f95-8678-193f25b3697d"
+ },
+ {
+  "n": 232,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "subtopic": "Linked List",
+  "name": "Area of Triangle",
+  "link": "https://learning.ccbp.in/question/38ddc85b-255c-4889-8d12-31bda345984e"
+ },
+ {
+  "n": 233,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "subtopic": "Linked List",
+  "name": "Convert Doubly Linked List to Array",
+  "link": "https://learning.ccbp.in/question/3ae82ec4-6dcf-4192-9bc4-6ad7a7cdbab5"
+ },
+ {
+  "n": 234,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "subtopic": "Linked List",
+  "name": "Clone Smart Device Chain with Random Pointer",
+  "link": "https://learning.ccbp.in/question/41ad3245-6c2d-4615-b8e8-70c60ce23226"
+ },
+ {
+  "n": 235,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "subtopic": "Linked List",
+  "name": "Kairo String",
+  "link": "https://learning.ccbp.in/question/44351136-3e51-4391-8e2b-ffc9e626176e"
+ },
+ {
+  "n": 236,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "subtopic": "Linked List",
+  "name": "Split a CLL into Two Balanced Lists",
+  "link": "https://learning.ccbp.in/question/44b04463-7c84-423a-b0cc-ddf3a283d485"
+ },
+ {
+  "n": 237,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "subtopic": "Linked List",
+  "name": "Range from Sorted Array",
+  "link": "https://learning.ccbp.in/question/45349f1b-fe27-47ba-aa56-6c3ab910bf73"
+ },
+ {
+  "n": 238,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "subtopic": "Linked List",
+  "name": "Verify if a Linked List Forms a Circle",
+  "link": "https://learning.ccbp.in/question/4aac471a-80f5-4b42-a5db-bd0a8d1318ce"
+ },
+ {
+  "n": 239,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "subtopic": "Linked List, Merge Sort",
+  "name": "Minimum Deletion Distance",
+  "link": "https://learning.ccbp.in/question/4ec2e043-bab9-4293-9449-b2b03356d734"
+ },
+ {
+  "n": 240,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Recursion",
+  "subtopic": "Subsequences & Recursion",
+  "name": "Printing only one Subsequence with Sum k",
+  "link": "https://learning.ccbp.in/question/30789ab8-68ab-4267-94ca-4a437c98d4c1"
+ },
+ {
+  "n": 241,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Recursion",
+  "subtopic": "Subsequences & Recursion",
+  "name": "Counting Subsequences with Sum k",
+  "link": "https://learning.ccbp.in/question/3a26ffa6-47e8-4b73-8a4e-105eaaf1dea2"
+ },
+ {
+  "n": 242,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Recursion",
+  "subtopic": "Subsequences & Recursion",
+  "name": "Printing All Subsequences",
+  "link": "https://learning.ccbp.in/question/4c380d2e-9f96-4b7e-8d8c-b3a957d64478"
+ },
+ {
+  "n": 243,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Recursion",
+  "subtopic": "Subsequences & Recursion",
+  "name": "Longest Subsequence of Distinct Elements",
+  "link": "https://learning.ccbp.in/question/98f48351-bb80-4b48-806c-e8ca38c20d08"
+ },
+ {
+  "n": 244,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Recursion",
+  "subtopic": "Subsequences & Recursion",
+  "name": "Combination Sum II",
+  "link": "https://learning.ccbp.in/question/a4a48560-e9b6-471b-9944-070273449c84"
+ },
+ {
+  "n": 245,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Recursion",
+  "subtopic": "Subsequences & Recursion",
+  "name": "Implement Pow(x, n)",
+  "link": "https://learning.ccbp.in/question/d4333c94-1fec-427b-bff0-c511649dccbc"
+ },
+ {
+  "n": 246,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Sliding Window",
+  "subtopic": "Two Pointers",
+  "name": "Divide a Circular Train Route",
+  "link": "https://learning.ccbp.in/question/6b99f2e4-8a1d-4e04-b5fe-5404c5bc3df9"
+ },
+ {
+  "n": 247,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Sliding Window",
+  "subtopic": "Two Pointers",
+  "name": "Mirroring a Binary Tree",
+  "link": "https://learning.ccbp.in/question/8fb72ec4-49dc-4222-ba76-db2f6d6a7c06"
+ },
+ {
+  "n": 248,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Sliding Window",
+  "subtopic": "Sliding Window",
+  "name": "String Shuffle Validation",
+  "link": "https://learning.ccbp.in/question/15745ac4-8d2d-4a5c-88d8-9ce416fd4930"
+ },
+ {
+  "n": 249,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Sliding Window",
+  "subtopic": "Array, Sorting, Two Pointers",
+  "name": "Minimum Boats Required",
+  "link": "https://learning.ccbp.in/question/5420c247-c4da-458d-9bbf-f6a53ceece3a"
+ },
+ {
+  "n": 250,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Sliding Window",
+  "subtopic": "Array, Sliding Window",
+  "name": "Interesting Digits Sum",
+  "link": "https://learning.ccbp.in/question/559d428d-72d4-4682-99ab-f01ea5290aae"
+ },
+ {
+  "n": 251,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Sliding Window",
+  "subtopic": "Array, Sliding Window",
+  "name": "Shortest Palindrome Substring",
+  "link": "https://learning.ccbp.in/question/17904b83-2f98-4b0d-87ca-9bc146ef6fa4"
+ },
+ {
+  "n": 252,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Sliding Window",
+  "subtopic": "Array, Sliding Window",
+  "name": "Reverse A Number",
+  "link": "https://learning.ccbp.in/question/187e414c-9cbd-41cb-920a-4982988a6a76"
+ },
+ {
+  "n": 253,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Sliding Window",
+  "subtopic": "Linked List, Merge Sort",
+  "name": "Maximum Hop Score I",
+  "link": "https://learning.ccbp.in/question/509cc7fa-cdbe-404e-9ab1-f680d35dec1b"
+ },
+ {
+  "n": 254,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Sliding Window",
+  "subtopic": "Linked List",
+  "name": "Drone Pruning on a Fibonacci Canopy",
+  "link": "https://learning.ccbp.in/question/522dd77a-24f5-4308-b994-436dc8694e8c"
+ },
+ {
+  "n": 255,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Stacks & Queues",
+  "subtopic": "Stack",
+  "name": "Count Hidden Forts in a Desert",
+  "link": "https://learning.ccbp.in/question/a7c7c41c-49ff-4504-a537-d04fb031e8a3"
+ },
+ {
+  "n": 256,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Stacks & Queues",
+  "subtopic": "Queue",
+  "name": "Queue Implementation Using Linked List",
+  "link": "https://learning.ccbp.in/question/1863b480-e113-46a8-97ea-94c3eb902297"
+ },
+ {
+  "n": 257,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Stacks & Queues",
+  "subtopic": "Stack",
+  "name": "Stack Implementation Using Linked List",
+  "link": "https://learning.ccbp.in/question/64ae15a7-b944-46a5-b6f2-4d6c4edc763d"
+ },
+ {
+  "n": 258,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Stacks & Queues",
+  "subtopic": "Array, Stack",
+  "name": "Next Greater Element",
+  "link": "https://learning.ccbp.in/question/a150d6da-0a35-46c0-be6f-d40659ccff97"
+ },
+ {
+  "n": 259,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Stacks & Queues",
+  "subtopic": "String, Stack",
+  "name": "Balanced Parenthesis",
+  "link": "https://learning.ccbp.in/question/af9a3af2-3528-4f85-8eb5-af68b93d0a77"
+ },
+ {
+  "n": 260,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Stacks & Queues",
+  "subtopic": "Stack",
+  "name": "Stack Implementation Using Arrays",
+  "link": "https://learning.ccbp.in/question/b273fa40-3e14-464b-83a0-1093aab643c7"
+ },
+ {
+  "n": 261,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Stacks & Queues",
+  "subtopic": "Stack",
+  "name": "Implement Stack Using Queue",
+  "link": "https://learning.ccbp.in/question/ce28249d-ceca-4710-81a2-a8b7fd4c5816"
+ },
+ {
+  "n": 262,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Stacks & Queues",
+  "subtopic": "Linked List",
+  "name": "Linked List Partitioning",
+  "link": "https://learning.ccbp.in/question/54da1a1b-7dd0-4e7f-ace5-5f5d157695ce"
+ },
+ {
+  "n": 263,
+  "level": "L3",
+  "difficulty": "Easy",
+  "topic": "Stacks & Queues",
+  "subtopic": "Linked List",
+  "name": "Maximum Aligned Prefix",
+  "link": "https://learning.ccbp.in/question/5bcdb45a-a2e1-4c21-9e92-ab262694a4a5"
+ },
+ {
+  "n": 264,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Tries & Bits",
+  "subtopic": "Math, Bit Manipulation",
+  "name": "Min Bit Flips for OR Operation",
+  "link": "https://learning.ccbp.in/question/04ab2d81-cd5f-406d-8399-3e43cd8aefd4"
+ },
+ {
+  "n": 265,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Tries & Bits",
+  "subtopic": "Bit Manipulation",
+  "name": "Keyboard Typing Distance",
+  "link": "https://learning.ccbp.in/question/09c7c836-4202-4488-8d4b-1f42b6dcd1ab"
+ },
+ {
+  "n": 266,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Tries & Bits",
+  "subtopic": "Bit Manipulation",
+  "name": "Binary Layer Median",
+  "link": "https://learning.ccbp.in/question/14eb88b9-995e-4681-9d6c-52284afd8e32"
+ },
+ {
+  "n": 267,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Tries & Bits",
+  "subtopic": "Array, Bit Manipulation",
+  "name": "Convert Doubly Linked List to Array I",
+  "link": "https://learning.ccbp.in/question/72545451-58c2-45b8-b938-9ab2c1a42649"
+ },
+ {
+  "n": 268,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Tries & Bits",
+  "subtopic": "Array, Bit Manipulation",
+  "name": "Warehouse Intake Sequencing",
+  "link": "https://learning.ccbp.in/question/77402b54-afba-460e-86cf-f78257caeca2"
+ },
+ {
+  "n": 269,
+  "level": "L3",
+  "difficulty": "Medium",
+  "topic": "Tries & Bits",
+  "subtopic": "Bit Manipulation",
+  "name": "New Palindrome",
+  "link": "https://learning.ccbp.in/question/7ad4681f-e0a2-4097-9cde-c80921eebcfc"
+ },
+ {
+  "n": 270,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Trapping Rainwater",
+  "link": "https://learning.ccbp.in/question/3abb86d8-dd17-4582-8113-095a561cd0af"
+ },
+ {
+  "n": 271,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Arrays",
+  "subtopic": "Core Array Patterns",
+  "name": "Shortest Subarray with Sum k",
+  "link": "https://learning.ccbp.in/question/7fade59f-366a-4cfb-a805-948b74fc244b"
+ },
+ {
+  "n": 272,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Median of Two Sorted Arrays",
+  "link": "https://learning.ccbp.in/question/e1b4d9af-09b8-4fc4-93a2-78ce3a381441"
+ },
+ {
+  "n": 273,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Binary Search",
+  "subtopic": "Binary Search & BS-on-Answer",
+  "name": "Median in a row-wise sorted Matrix",
+  "link": "https://learning.ccbp.in/question/70026fe3-7380-4ad6-ada5-2f592bedec46"
+ },
+ {
+  "n": 274,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Binary Tree",
+  "subtopic": "Tree Traversals & Views",
+  "name": "Vertical Order Traversal of Binary Tree",
+  "link": "https://learning.ccbp.in/question/3fbc18f5-f7a0-40a2-a648-f8c8c3319b8f"
+ },
+ {
+  "n": 275,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Graphs",
+  "subtopic": "Graph",
+  "name": "Bake Budget",
+  "link": "https://learning.ccbp.in/question/8b77708e-3d26-4e4b-8bca-6742dffbb89b"
+ },
+ {
+  "n": 276,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Graphs",
+  "subtopic": "Graph",
+  "name": "Time Conversion with Minimum Operations",
+  "link": "https://learning.ccbp.in/question/8e71aab2-6264-4ec2-8b5f-694fbad45c97"
+ },
+ {
+  "n": 277,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Graphs",
+  "subtopic": "Graph",
+  "name": "Minimum Moves to Solve a Sliding Puzzle",
+  "link": "https://learning.ccbp.in/question/930362da-6b9c-11f0-9463-325096b39f47"
+ },
+ {
+  "n": 278,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Graphs",
+  "subtopic": "Graph",
+  "name": "Maximum Sum in Circular Sensor Data",
+  "link": "https://learning.ccbp.in/question/a9c04d4c-ed09-43bd-ba7b-7deb142a7dfa"
+ },
+ {
+  "n": 279,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Graphs",
+  "subtopic": "Graph",
+  "name": "Count Good Strings",
+  "link": "https://learning.ccbp.in/question/c109a61a-b520-482b-a646-ce768f996e0d"
+ },
+ {
+  "n": 280,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Graphs",
+  "subtopic": "Graph",
+  "name": "Max-Edge Waived Path",
+  "link": "https://learning.ccbp.in/question/c7c82146-49ad-46f5-bfca-8189af82e0b1"
+ },
+ {
+  "n": 281,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Graphs",
+  "subtopic": "Graph",
+  "name": "Minimum Steps to Reach a Target",
+  "link": "https://learning.ccbp.in/question/0082732f-c356-4bc1-a00a-3727e10f0875"
+ },
+ {
+  "n": 282,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Interview: Array Manipulation",
+  "subtopic": "Array Manipulation / Sliding Window-Deque",
+  "name": "Binary array: remove first/last elements so remaining sum = S, minimise operations (or -1)",
+  "link": "https://learning.ccbp.in/question/04bca6d5-906e-4dc5-8689-218cffb48406"
+ },
+ {
+  "n": 283,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Interview: Array Manipulation",
+  "subtopic": "Array Manipulation / Implementation",
+  "name": "Implement the code for the min-operations sum problem (live compiler)",
+  "link": "https://learning.ccbp.in/question/ba9cf94d-eeaa-46bb-97f8-0e237e06006e"
+ },
+ {
+  "n": 284,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Interview: Array Problems",
+  "subtopic": "Array Problems / Pair Counting with Conditions",
+  "name": "Count pairs (i<j) where a[j]-a[i] equals j-i — explain the problem and approach",
+  "link": "https://learning.ccbp.in/question/39f1a8fd-ba30-42f3-a66d-bc05d2a20037"
+ },
+ {
+  "n": 285,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Interview: Array Problems",
+  "subtopic": "Array Problems / Two Pointer",
+  "name": "Candy problem: two eaters from both ends, equal total weight, maximise candies eaten — output for [10,20,10]?",
+  "link": "https://learning.ccbp.in/question/052df85a-7536-4924-b379-869579bb4520"
+ },
+ {
+  "n": 286,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Interview: Array Problems",
+  "subtopic": "Array Problems / Pair Sum Optimization",
+  "name": "Code the optimised power-of-2 pair solution",
+  "link": "https://learning.ccbp.in/question/ec420b17-33b8-41fc-96f7-f10870652f92"
+ },
+ {
+  "n": 287,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Interview: Array Problems",
+  "subtopic": "Array Problems / Pair Counting",
+  "name": "Count pairs (i<j) where sum of elements equals their product",
+  "link": "https://learning.ccbp.in/question/c126e578-5bd5-486b-a341-a507bcb5a702"
+ },
+ {
+  "n": 288,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Interview: Array Problems",
+  "subtopic": "Array Problems / Two Pointer",
+  "name": "Approach if the array is sorted vs unsorted?",
+  "link": "https://learning.ccbp.in/question/8f387d4a-b1f9-40b6-a689-a4eb70ee7d9c"
+ },
+ {
+  "n": 289,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Interview: Array Problems",
+  "subtopic": "Array Problems / Implementation Details",
+  "name": "Walk through the code you implemented for this problem",
+  "link": "https://learning.ccbp.in/question/3ec16e70-8d06-4db6-a199-c22010441fbf"
+ },
+ {
+  "n": 290,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Interview: Bit Manipulation",
+  "subtopic": "Bit Manipulation / Problem-Solving Optimization",
+  "name": "How does bit manipulation help find pairs summing to a value?",
+  "link": "https://learning.ccbp.in/question/1964eed9-ef7c-4b45-8a2c-4feb48dc33eb"
+ },
+ {
+  "n": 291,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Interview: Data Structures",
+  "subtopic": "Data Structures / Multiset",
+  "name": "Optimal approach using an ordered structure (multiset)?",
+  "link": "https://learning.ccbp.in/question/81c60b5f-611f-44dc-bf75-0fe05e5b33b0"
+ },
+ {
+  "n": 292,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Interview: Data Structures",
+  "subtopic": "Data Structures / Multiset Implementation",
+  "name": "Implement the optimal multiset-based solution",
+  "link": "https://learning.ccbp.in/question/4bbc1efc-d607-47ba-b8a0-1437784ac327"
+ },
+ {
+  "n": 293,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Interview: Grid Problems",
+  "subtopic": "Grid Problems / Trapping Rain Water II",
+  "name": "Trapping Rain Water II — recent competitive programming problem discussion",
+  "link": "https://learning.ccbp.in/question/af779e62-44b6-4946-85ee-e61d4bb9f7f1"
+ },
+ {
+  "n": 294,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Interview: String Problems",
+  "subtopic": "String Problems / Palindrome Conversion",
+  "name": "Even-length string, swaps only at i and i+2 — can it become a palindrome?",
+  "link": "https://learning.ccbp.in/question/b71f5137-9637-44c0-88e9-9278262b11af"
+ },
+ {
+  "n": 295,
+  "level": "L4",
+  "difficulty": "Hard",
+  "topic": "Interview: String Problems",
+  "subtopic": "String Problems / Palindrome Check",
+  "name": "Even-length lowercase string, swap positions i and i+2 — palindrome feasibility",
+  "link": "https://learning.ccbp.in/question/d3d81ade-cded-4019-86fc-9c27e64385c7"
+ },
+ {
+  "n": 296,
+  "level": "L4",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "subtopic": "Linked List",
+  "name": "Find Position in 2D Array",
+  "link": "https://learning.ccbp.in/question/66a4d020-1550-4ec0-9d5a-e2531e32873a"
+ },
+ {
+  "n": 297,
+  "level": "L4",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "subtopic": "Linked List",
+  "name": "Collect the Gold Coins",
+  "link": "https://learning.ccbp.in/question/72bf7626-f691-48a4-81d3-e54c35a394ec"
+ },
+ {
+  "n": 298,
+  "level": "L4",
+  "difficulty": "Easy",
+  "topic": "Linked List",
+  "subtopic": "Linked List",
+  "name": "Threshold Frequency Substrings",
+  "link": "https://learning.ccbp.in/question/75734378-2d77-4617-96b5-10173639bfaf"
+ },
+ {
+  "n": 299,
+  "level": "L4",
+  "difficulty": "Easy",
+  "topic": "Stacks & Queues",
+  "subtopic": "Linked List",
+  "name": "Validate Phrase as Subsequence of Article",
+  "link": "https://learning.ccbp.in/question/79697491-f112-4343-96fd-30baad037f94"
+ },
+ {
+  "n": 300,
+  "level": "L4",
+  "difficulty": "Easy",
+  "topic": "Stacks & Queues",
+  "subtopic": "Linked List",
+  "name": "Integer to Roman Numeral Conversion",
+  "link": "https://learning.ccbp.in/question/8196cdd9-a1fa-4c22-b5ae-ec8cf869a157"
+ }
+]

@@ -14,6 +14,7 @@ import { ContentSkeleton } from "@/components/app-header";
 import { NoStoredData, RefetchBar } from "@/components/report/refetch-bar";
 import { Card, Icon, SectionTitle, TONE_BAR, TONE_TEXT, type Tone } from "@/components/report/ui";
 import { formatExamDate, formatScore } from "./offline-cards";
+import { PlanTab } from "@/components/report/tab-plan";
 import { OfflineFeedbackView } from "./offline-feedback";
 
 function scoreTone(pct: number | null): Tone {
@@ -96,6 +97,16 @@ export function OfflineAttemptView({ attempts, title, name, email }: { attempts:
             Your detailed feedback for this assessment is being prepared. Use Refetch later to check whether it&apos;s ready.
           </p>
         </Card>
+      )}
+      {attempt.weeklyPlan && attempt.weeklyPlan.length > 0 && (
+        <PlanTab
+          key={`plan-${attempt.assessmentId}`}
+          weeks={attempt.weeklyPlan}
+          storageKey={`competency-report:offline-plan:${attempt.assessmentId}:${email}`}
+          title={`${attempt.weeklyPlan.length}-Week Guide`}
+          subtitle="Built from the gaps in this report: one focus topic a week, with the course to study and practice questions to solve."
+          name={name}
+        />
       )}
     </div>
   );
