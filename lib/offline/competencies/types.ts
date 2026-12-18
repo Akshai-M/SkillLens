@@ -1,4 +1,5 @@
 // Types shared by every offline competency. Safe for the browser: no server imports.
+import type { AiWeek } from "@/lib/report/ai";
 
 /**
  * What a section contains, which decides what the AI is given for it:
@@ -65,4 +66,6 @@ export type OfflineAttempt = {
   sections: { title: string; scored: number | null; max: number | null }[];
   /** null until the report has been generated. */
   feedback: OfflineStudentFeedback | null;
+  /** Weekly guide built from the report (only some assessments have one). */
+  weeklyPlan?: AiWeek[];
 };

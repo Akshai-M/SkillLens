@@ -2,8 +2,10 @@
 // Only attempts the student actually took are returned. The AI report is cut down to its
 // student-facing parts; feedback_input (questions and answers) never leaves the server.
 import { db } from "../db";
+import { DSA_PLAN_ASSESSMENTS, dsaWeeklyPlan } from "./practice/dsa-plan";
 import {
   offlineCompetencyForTitle,
+  percent,
   type OfflineActionItem,
   type OfflineAttempt,
   type OfflinePriority,
@@ -102,15 +104,20 @@ export async function fetchOfflineAttempts(email: string): Promise<{ attempts: O
   for (const r of rows) {
     const competency = offlineCompetencyForTitle(r.title);
     if (!competency) continue;
+    const score = toNumber(r.user_score);
+    const maxScore = toNumber(r.total_score);
+    const feedback = studentFeedback(r.raw_feedback);
+    const weeklyPlan = DSA_PLAN_ASSESSMENTS.has(r.assessment_id) ? dsaWeeklyPlan(feedback, percent(score, maxScore)) : [];
     attempts.push({
       assessmentId: r.assessment_id,
       slug: competency.slug,
       title: competency.title,
       examDate: toDay(r.exam_date),
-      score: toNumber(r.user_score),
-      maxScore: toNumber(r.total_score),
+      score,
+      maxScore,
       sections: (r.section_scores ?? []).map((s) => ({ title: s.title, scored: toNumber(s.scored), max: toNumber(s.max) })),
-      feedback: studentFeedback(r.raw_feedback),
+      feedback,
+      ...(weeklyPlan.length > 0 && { weeklyPlan }),
     });
   }
   attempts.sort((a, b) => b.examDate.localeCompare(a.examDate));

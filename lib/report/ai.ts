@@ -41,6 +41,8 @@ export type AiWeek = {
   target: string;
   tasks: string[];
   questions: PracticeQuestion[];
+  /** Course material for the week (offline weekly guides only). */
+  learning?: PracticeQuestion[];
 };
 
 export type AiReport = {
