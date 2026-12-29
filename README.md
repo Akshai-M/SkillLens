@@ -1,4 +1,4 @@
-# SkillLens — Technical Interview Reports
+# SkillLens — Competency Assessment Reports
 
 Students sign in with their email and see feedback from their technical interviews,
 one page per competency:

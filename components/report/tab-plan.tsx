@@ -89,6 +89,8 @@ export function PlanTab({
   subtitle,
   name,
   title,
+  hideExport = false,
+  weekTabs = false,
 }: {
   weeks: AiWeek[];
   storageKey: string;
@@ -96,11 +98,17 @@ export function PlanTab({
   name: string;
   /** Overrides the default "Personalized N-Week Remediation Roadmap" heading. */
   title?: string;
+  /** Hide "Export Plan" when the page has its own download for the whole report. */
+  hideExport?: boolean;
+  /** One tab per week instead of every week stacked (printing still shows every week). */
+  weekTabs?: boolean;
 }) {
   const { done, toggle, clear } = useDoneTasks(storageKey);
   const [confirmReset, setConfirmReset] = useState(false);
+  const [activeWeek, setActiveWeek] = useState(weeks[0]?.week);
+  const weekIds = (w: AiWeek) => [...w.tasks.map((_, i) => `${w.week}:${i}`), ...w.questions.map((_, i) => questionId(w.week, i))];
   // One combined progress figure for tasks and practice questions.
-  const validIds = weeks.flatMap((w) => [...w.tasks.map((_, i) => `${w.week}:${i}`), ...w.questions.map((_, i) => questionId(w.week, i))]);
+  const validIds = weeks.flatMap(weekIds);
   const doneValid = done.filter((id) => validIds.includes(id));
   const total = validIds.length;
   const completed = doneValid.length;
@@ -126,9 +134,11 @@ export function PlanTab({
           <p className="text-xs text-subtle">{subtitle}</p>
         </div>
         <div className="no-print flex shrink-0 flex-wrap items-center gap-3">
-          <Button type="button" variant="secondary" size="sm" onClick={exportPlan}>
-            <Icon name="download" /> Export Plan (.md)
-          </Button>
+          {!hideExport && (
+            <Button type="button" variant="secondary" size="sm" onClick={exportPlan}>
+              <Icon name="download" /> Export Plan (.md)
+            </Button>
+          )}
           {completed > 0 &&
             (confirmReset ? (
               <span className="inline-flex items-center gap-2 text-xs">
@@ -178,9 +188,46 @@ export function PlanTab({
 
       </div>
 
+      {weekTabs && weeks.length > 1 && (
+        <div role="tablist" aria-label="Weeks" className="no-print -mx-1 flex gap-2 overflow-x-auto px-1 py-1">
+          {weeks.map((w) => {
+            const active = w.week === activeWeek;
+            const ids = weekIds(w);
+            const doneCount = ids.filter((id) => done.includes(id)).length;
+            const finished = ids.length > 0 && doneCount === ids.length;
+            return (
+              <button
+                key={w.week}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => setActiveWeek(w.week)}
+                className={`w-52 shrink-0 rounded-xl border px-4 py-3 text-left transition-colors ${
+                  active ? "border-brand bg-white shadow-sm" : "border-line bg-slate-50 hover:border-slate-300 hover:bg-white"
+                }`}
+              >
+                <span className="flex items-center justify-between gap-2 font-mono text-xs font-semibold text-subtle">
+                  <span>WEEK {String(w.week).padStart(2, "0")}</span>
+                  <span className={finished ? "text-good" : ""}>
+                    {doneCount}/{ids.length}
+                  </span>
+                </span>
+                <span className={`mt-1 line-clamp-2 block text-sm font-semibold leading-snug ${active ? "text-ink" : "text-slate-700"}`}>{w.focus}</span>
+              </button>
+            );
+          })}
+        </div>
+      )}
+
       <div className="space-y-6">
         {weeks.map((w) => (
-          <article data-pdf-block key={w.week} className="print-avoid-break space-y-4 rounded-lg border border-line bg-slate-50/30 p-4 sm:p-6">
+          <article
+            data-pdf-block
+            key={w.week}
+            className={`print-avoid-break space-y-4 rounded-lg border border-line bg-slate-50/30 p-4 sm:p-6 ${
+              weekTabs && weeks.length > 1 && w.week !== activeWeek ? "hidden print:block" : ""
+            }`}
+          >
             <header className="flex flex-col justify-between gap-3 border-b border-line pb-3 sm:flex-row sm:items-start">
               <div className="space-y-1">
                 <p className="flex items-center gap-2 font-mono text-xs font-semibold text-subtle">

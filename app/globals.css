@@ -3,50 +3,50 @@
 @import "shadcn/tailwind.css";
 
 :root {
-  /* Light slate palette, matching the report design reference. */
+  /* Warm paper and forest green palette, used across the admin and student sites. */
   color-scheme: light;
-  --canvas: #f8fafc;
-  --surface: #ffffff;
-  --sunken: #f8fafc;
-  --ink: #0f172a;
-  --subtle: #64748b;
-  --line: #e2e8f0;
-  --brand: #0f172a;
-  --brand-strong: #1e293b;
-  --brand-soft: #f1f5f9;
-  --on-brand: #ffffff;
-  --good: #047857;
-  --good-soft: #ecfdf5;
-  --good-bar: #059669;
-  --warn: #b45309;
-  --warn-soft: #fffbeb;
-  --warn-bar: #d97706;
-  --bad: #be123c;
-  --bad-soft: #fff1f2;
-  --bad-bar: #e11d48;
-  --amber: #78350f;
-  --amber-soft: #fffbeb;
-  --amber-line: #fde68a;
-  /* shadcn/ui tokens, mapped onto the same slate palette. */
+  --canvas: #faf6ee;
+  --surface: #fffdfa;
+  --sunken: #f1ece2;
+  --ink: #0d1f16;
+  --subtle: #4a5a50;
+  --line: #e1dacc;
+  --brand: #124830;
+  --brand-strong: #0d3a26;
+  --brand-soft: #f1eadc;
+  --on-brand: #fbf8f1;
+  --accent: #f0dcb1;
+  --good: #036639;
+  --good-soft: #d2f6dd;
+  --good-bar: #036639;
+  --warn: #8e5400;
+  --warn-soft: #ffedc1;
+  --warn-bar: #c98a1b;
+  --bad: #b63613;
+  --bad-soft: #ffe1d7;
+  --bad-bar: #b63613;
+  --amber: #8e5400;
+  --amber-soft: #ffedc1;
+  --amber-line: #e9c27a;
+  /* shadcn/ui tokens, mapped onto the same palette. */
   --radius: 0.5rem;
-  --background: #ffffff;
-  --foreground: #0f172a;
-  --card: #ffffff;
-  --card-foreground: #0f172a;
-  --popover: #ffffff;
-  --popover-foreground: #0f172a;
-  --primary: #0f172a;
-  --primary-foreground: #ffffff;
-  --secondary: #f1f5f9;
-  --secondary-foreground: #0f172a;
-  --muted: #f1f5f9;
-  --muted-foreground: #64748b;
-  --accent: #f1f5f9;
-  --accent-foreground: #0f172a;
-  --destructive: #e11d48;
-  --border: #e2e8f0;
-  --input: #e2e8f0;
-  --ring: #94a3b8;
+  --muted: #f1ece2;
+  --background: #faf6ee;
+  --foreground: #0d1f16;
+  --card: #fffdfa;
+  --card-foreground: #0d1f16;
+  --popover: #fffdfa;
+  --popover-foreground: #0d1f16;
+  --primary: #124830;
+  --primary-foreground: #fbf8f1;
+  --secondary: #f1eadc;
+  --secondary-foreground: #0d1f16;
+  --muted-foreground: #4a5a50;
+  --accent-foreground: #0d1f16;
+  --destructive: #b63613;
+  --border: #e1dacc;
+  --input: #e1dacc;
+  --ring: #124830;
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);
@@ -133,6 +133,52 @@ body {
   color: var(--ink);
 }
 
+/*
+ * Some shared report components still use Tailwind slate, white and emerald utilities directly.
+ * Remap them onto the palette so every page picks up the same look.
+ */
+.bg-white {
+  background-color: var(--surface);
+}
+.bg-white\/60 {
+  background-color: color-mix(in srgb, var(--surface) 60%, transparent);
+}
+.bg-white\/95 {
+  background-color: color-mix(in srgb, var(--surface) 95%, transparent);
+}
+.bg-slate-50 {
+  background-color: #f7f3ea;
+}
+.bg-slate-100 {
+  background-color: var(--muted);
+}
+.bg-slate-500 {
+  background-color: #515b6c;
+}
+.text-slate-600,
+.text-slate-700 {
+  color: var(--subtle);
+}
+.border-slate-300,
+.border-slate-400 {
+  border-color: var(--line);
+}
+.ring-slate-200 {
+  --tw-ring-color: var(--line);
+}
+.bg-emerald-50 {
+  background-color: var(--good-soft);
+}
+.bg-emerald-500 {
+  background-color: var(--good-bar);
+}
+.border-emerald-200 {
+  border-color: #a7e3be;
+}
+.text-emerald-700 {
+  color: var(--good);
+}
+
 @media print {
   .no-print {
     display: none !important;
@@ -157,4 +203,3 @@ body {
     @apply bg-background text-foreground;
   }
 }
-

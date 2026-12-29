@@ -6,7 +6,7 @@ import { readAdminRole } from "@/lib/session";
 import { AdminHeader } from "./admin-header";
 import { AdminDashboard } from "./dashboard";
 
-export const metadata: Metadata = { title: "Admin · Competency Technical Interview Report" };
+export const metadata: Metadata = { title: "Admin · Competency Assessment Report" };
 
 export default function AdminPage() {
   return (

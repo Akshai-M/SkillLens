@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
 import {
   bestOfflineAttempt,
   getOfflineCompetency,
@@ -14,7 +13,12 @@ import { ContentSkeleton } from "@/components/app-header";
 import { NoStoredData, RefetchBar } from "@/components/report/refetch-bar";
 import { Card, Icon, SectionTitle, TONE_BAR, TONE_TEXT, type Tone } from "@/components/report/ui";
 import { formatExamDate, formatScore } from "./offline-cards";
+import { FileDown } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { downloadMarkdown } from "@/components/report/export-markdown";
+import { AttemptSwitcher, BestTag, HistoryTable, ViewAttemptButton } from "@/components/report/attempt-switcher";
 import { PlanTab } from "@/components/report/tab-plan";
+import { offlineAttemptToMarkdown, offlinePlanKey } from "./export-markdown";
 import { OfflineFeedbackView } from "./offline-feedback";
 
 function scoreTone(pct: number | null): Tone {
@@ -73,82 +77,106 @@ export function OfflineReport({ slug, email, name }: { slug: string; email: stri
 }
 
 /**
- * One competency's offline attempts (newest first): attempt picker, scores and feedback.
- * Shared by the student's page and the admin lookup.
+ * One competency's offline attempts (newest first) with the same Best / Latest / History
+ * switcher as interview reports. Shared by the student's page and the admin lookup.
  */
 export function OfflineAttemptView({ attempts, title, name, email }: { attempts: OfflineAttempt[]; title: string; name: string; email: string }) {
-  const [selectedId, setSelectedId] = useState<string | null>(null);
-  const attempt = attempts.find((a) => a.assessmentId === selectedId) ?? attempts[0];
-  const best = bestOfflineAttempt(attempts);
+  return (
+    <AttemptSwitcher
+      attempts={attempts}
+      attemptKey={(a) => a.assessmentId}
+      best={bestOfflineAttempt(attempts)}
+      noun="assessment"
+      // key resets the section tabs and filters when switching attempts
+      renderAttempt={(a) => <OfflineAttemptDetail key={a.assessmentId} attempt={a} title={title} name={name} email={email} />}
+      renderHistory={({ bestKey, onOpen }) => <OfflineHistory attempts={attempts} bestKey={bestKey} onOpen={onOpen} />}
+      emptyTitle="No scored assessment yet"
+      emptyBody="Your best result will show here once an assessment has been scored."
+    />
+  );
+}
+
+/** One attempt: download, scores, feedback and weekly guide. */
+function OfflineAttemptDetail({ attempt, title, name, email }: { attempt: OfflineAttempt; title: string; name: string; email: string }) {
+  // Download (.md): everything on this page for the selected attempt, weekly guide included.
+  const exportMarkdown = () => {
+    const slug = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    downloadMarkdown(
+      offlineAttemptToMarkdown({ attempt, title, name, email }),
+      `${slug(name) || "student"}-${attempt.slug}-offline-${attempt.examDate || "assessment"}-report.md`,
+    );
+  };
 
   return (
     <div className="space-y-6">
-      {attempts.length > 1 && (
-        <AttemptPicker attempts={attempts} selected={attempt} latestId={attempts[0].assessmentId} bestId={best?.assessmentId} onSelect={setSelectedId} />
-      )}
+      <div className="no-print flex justify-end">
+        <Button type="button" size="sm" onClick={exportMarkdown}>
+          <FileDown aria-hidden /> Download (.md)
+        </Button>
+      </div>
       <ScoreHero attempt={attempt} title={title} name={name} email={email} />
-      <SectionScores attempt={attempt} />
-      {attempt.feedback ? (
-        <OfflineFeedbackView key={attempt.assessmentId} feedback={attempt.feedback} scores={attempt.sections} />
-      ) : (
-        <Card>
-          <SectionTitle title="Feedback" />
-          <p className="mt-3 text-sm text-subtle">
-            Your detailed feedback for this assessment is being prepared. Use Refetch later to check whether it&apos;s ready.
-          </p>
-        </Card>
-      )}
+      {/* Summary and section scores side by side on wide screens, stacked on phones. */}
+      <div className={`grid grid-cols-1 gap-6 ${attempt.sections.length > 0 && (!attempt.feedback || attempt.feedback.summary) ? "lg:grid-cols-2" : ""}`}>
+        {attempt.feedback ? (
+          attempt.feedback.summary && (
+            <Card className="h-full">
+              <SectionTitle title="Summary" />
+              <p className="mt-3 leading-relaxed text-slate-700">{attempt.feedback.summary}</p>
+            </Card>
+          )
+        ) : (
+          <Card className="h-full">
+            <SectionTitle title="Feedback" />
+            <p className="mt-3 text-sm text-subtle">
+              Your detailed feedback for this assessment is being prepared. Use Refetch later to check whether it&apos;s ready.
+            </p>
+          </Card>
+        )}
+        <SectionScores attempt={attempt} />
+      </div>
+      {attempt.feedback && <OfflineFeedbackView key={attempt.assessmentId} feedback={attempt.feedback} scores={attempt.sections} />}
       {attempt.weeklyPlan && attempt.weeklyPlan.length > 0 && (
         <PlanTab
           key={`plan-${attempt.assessmentId}`}
           weeks={attempt.weeklyPlan}
-          storageKey={`competency-report:offline-plan:${attempt.assessmentId}:${email}`}
+          storageKey={offlinePlanKey(attempt.assessmentId, email)}
           title={`${attempt.weeklyPlan.length}-Week Guide`}
           subtitle="Built from the gaps in this report: one focus topic a week, with the course to study and practice questions to solve."
           name={name}
+          hideExport
+          weekTabs
         />
       )}
     </div>
   );
 }
 
-function AttemptPicker({
-  attempts,
-  selected,
-  latestId,
-  bestId,
-  onSelect,
-}: {
-  attempts: OfflineAttempt[];
-  selected: OfflineAttempt;
-  latestId: string;
-  bestId?: string;
-  onSelect: (id: string) => void;
-}) {
+/** Every offline attempt, newest first; attempt 1 is the oldest. */
+function OfflineHistory({ attempts, bestKey, onOpen }: { attempts: OfflineAttempt[]; bestKey?: string; onOpen: (key: string) => void }) {
   return (
-    <nav aria-label="Attempts" className="no-print flex flex-wrap gap-2">
-      {attempts.map((a) => {
-        const active = a.assessmentId === selected.assessmentId;
-        const tags = [a.assessmentId === latestId && "Latest", a.assessmentId === bestId && "Best"].filter(Boolean).join(" · ");
+    <HistoryTable headers={[{ label: "#" }, { label: "Date" }, { label: "Score", align: "right" }, { label: "Percentage", align: "right" }, { label: "Feedback" }]}>
+      {attempts.map((a, i) => {
+        const pct = percent(a.score, a.maxScore);
         return (
-          <button
-            key={a.assessmentId}
-            type="button"
-            onClick={() => onSelect(a.assessmentId)}
-            aria-pressed={active}
-            className={`rounded-lg border px-3 py-2 text-left text-sm transition ${
-              active ? "border-brand bg-white text-ink shadow-sm" : "border-line bg-slate-50 text-subtle hover:text-ink"
-            }`}
-          >
-            <span className="block font-medium">{formatExamDate(a.examDate)}</span>
-            <span className="font-mono text-xs">
-              {formatScore(a.score)}/{formatScore(a.maxScore)}
-              {tags && ` · ${tags}`}
-            </span>
-          </button>
+          <tr key={a.assessmentId} className="hover:bg-sunken">
+            <td className="px-5 py-3.5 font-mono text-subtle">{attempts.length - i}</td>
+            <td className="whitespace-nowrap px-5 py-3.5">
+              {formatExamDate(a.examDate)}
+              {a.assessmentId === bestKey && <BestTag />}
+            </td>
+            <td className="px-5 py-3.5 text-right font-semibold tabular-nums">
+              {formatScore(a.score)}
+              <span className="font-normal text-subtle">/{formatScore(a.maxScore)}</span>
+            </td>
+            <td className={`px-5 py-3.5 text-right font-mono tabular-nums ${TONE_TEXT[scoreTone(pct)]}`}>{pct != null ? `${pct}%` : "—"}</td>
+            <td className="px-5 py-3.5">{a.feedback ? "Ready" : "Being prepared"}</td>
+            <td className="px-5 py-3.5 text-right">
+              <ViewAttemptButton onClick={() => onOpen(a.assessmentId)} />
+            </td>
+          </tr>
         );
       })}
-    </nav>
+    </HistoryTable>
   );
 }
 
@@ -191,7 +219,7 @@ function ScoreHero({ attempt, title, name, email }: { attempt: OfflineAttempt; t
 function SectionScores({ attempt }: { attempt: OfflineAttempt }) {
   if (attempt.sections.length === 0) return null;
   return (
-    <Card>
+    <Card className="h-full">
       <SectionTitle title="Section scores" subtitle="Your score in each section of the assessment." />
       <ul className="mt-5 space-y-4">
         {attempt.sections.map((s) => {
