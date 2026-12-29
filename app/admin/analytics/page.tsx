@@ -36,7 +36,7 @@ async function Gate({ searchParams }: Pick<PageProps<"/admin/analytics">, "searc
       <AdminHeader active="/admin/analytics" role={role} />
       <main className="mx-auto w-full max-w-7xl flex-1 space-y-6 px-4 pb-28 pt-6 sm:px-6 sm:pb-24 sm:pt-8 lg:px-8">
         <div>
-          <h1 className="font-display text-2xl font-bold tracking-tight">User analytics</h1>
+          <h1 className="font-serif text-2xl font-semibold tracking-tight text-ink sm:text-3xl">User analytics</h1>
           <p className="mt-1 text-sm text-subtle">Student activity on the report site. Times are shown in IST.</p>
         </div>
         <AnalyticsFilterBar key={JSON.stringify(filters)} filters={filters} />

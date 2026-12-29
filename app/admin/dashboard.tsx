@@ -61,8 +61,8 @@ export function AdminDashboard() {
 
   return (
     <div className="space-y-6">
-      <section className="rounded-2xl border border-line bg-surface p-5 sm:p-7">
-        <h1 className="text-2xl font-semibold tracking-tight">Student lookup</h1>
+      <section className="rounded-3xl border border-line bg-surface p-5 shadow-sm sm:p-7">
+        <h1 className="font-serif text-2xl font-semibold tracking-tight text-ink sm:text-3xl">Student lookup</h1>
         <p className="mt-1 text-subtle">Full reports with interviewer audit notes, recordings and recorded levels. Nothing here is stored in the browser.</p>
         <form onSubmit={lookup} className="mt-5 flex flex-wrap gap-3">
           <label className="relative min-w-0 flex-1 basis-72">
@@ -83,7 +83,7 @@ export function AdminDashboard() {
           </Button>
         </form>
         {error && (
-          <p role="alert" className="mt-4 rounded-lg bg-bad-soft px-3 py-2 text-sm text-bad">
+          <p role="alert" className="mt-4 rounded-xl bg-bad-soft px-3 py-2 text-sm text-bad">
             {error}
           </p>
         )}
@@ -92,7 +92,7 @@ export function AdminDashboard() {
       {data && (
         <div>
           <div className="min-w-0">
-            <h2 className="break-words text-xl font-semibold tracking-tight sm:text-3xl">{data.name || data.email}</h2>
+            <h2 className="break-words font-serif text-2xl font-semibold tracking-tight text-ink sm:text-4xl">{data.name || data.email}</h2>
             <p className="mt-1 break-all font-mono text-sm text-subtle">{data.email}</p>
           </div>
 

@@ -41,7 +41,7 @@ export function Dashboard({ email, name }: { email: string; name: string }) {
     <>
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div className="min-w-0">
-          <h1 className="break-words text-xl font-semibold tracking-tight sm:text-3xl">Hi {data?.name || name}</h1>
+          <h1 className="break-words font-serif text-2xl font-semibold tracking-tight text-ink sm:text-4xl">Hi {data?.name || name}</h1>
           <p className="mt-1 text-sm text-subtle sm:text-base">{TABS.find((t) => t.id === tab)?.intro}</p>
         </div>
         {data && <RefetchBar fetchedAt={data.fetchedAt} />}
@@ -59,8 +59,8 @@ export function Dashboard({ email, name }: { email: string; name: string }) {
   );
 }
 
-const TAB_CLASS = "flex-1 rounded-lg px-4 py-2 text-center text-sm font-medium transition sm:flex-none sm:px-5";
-const tabState = (active: boolean) => (active ? "bg-white text-ink shadow-sm ring-1 ring-line" : "text-subtle hover:text-ink");
+const TAB_CLASS = "flex-1 rounded-lg border px-4 py-2 text-center text-sm font-medium transition sm:flex-none sm:px-5";
+const tabState = (active: boolean) => (active ? "border-brand bg-surface text-ink shadow-sm" : "border-transparent text-subtle hover:text-ink");
 
 /**
  * Switches between interview and offline results. For students the tab lives in the URL so Back
@@ -110,7 +110,7 @@ export function CompetencyCards({ data, onOpen }: { data: StudentData; onOpen?: 
   return (
     <section className="mt-8 sm:mt-10">
       <div className="mb-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 sm:mb-5">
-        <h2 className="font-display text-lg font-semibold tracking-tight sm:text-xl">Competencies Evaluation Matrix</h2>
+        <h2 className="font-serif text-xl font-semibold tracking-tight text-ink sm:text-2xl">Competencies Evaluation Matrix</h2>
         <p className="font-mono text-xs text-subtle sm:text-sm">
           {taken} of {COMPETENCIES.length} taken
         </p>

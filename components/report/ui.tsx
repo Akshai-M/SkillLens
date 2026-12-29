@@ -48,6 +48,7 @@ export const BAR_COLOR: Record<string, string> = {
   "backend-development": "bg-violet-500",
   "se-fundamentals": "bg-amber-500",
   "gen-ai": "bg-sky-500",
+  "ai-ml": "bg-teal-600",
 };
 
 export type Tone = "good" | "warn" | "bad" | "muted";
