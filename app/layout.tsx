@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Competency Technical Interview Report",
-  description: "Your technical interview feedback report",
+  title: "Competency Assessment Report",
+  description: "Your competency assessment feedback report",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

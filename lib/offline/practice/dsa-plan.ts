@@ -210,7 +210,7 @@ function pickQuestions(topic: Topic, used: Set<string>, startLevel: number): Pra
     .slice(0, QUESTIONS_PER_WEEK)
     .map((q) => {
       used.add(q.link);
-      return { name: `${q.name} (${q.level} · ${q.difficulty})`, link: q.link };
+      return { name: q.name, link: q.link };
     });
 }
 

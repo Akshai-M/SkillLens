@@ -59,15 +59,9 @@ export function OfflineFeedbackView({ feedback, scores }: { feedback: OfflineStu
   // Sections stay in assessment order, the order students saw them in the exam.
   const [selected, setSelected] = useState(0);
   const section = feedback.sections[Math.min(selected, feedback.sections.length - 1)];
+  // The overall summary is shown by the page, next to the section scores.
   return (
     <>
-      {feedback.summary && (
-        <Card>
-          <h2 className="font-display text-base font-semibold">Summary</h2>
-          <p className="mt-3 leading-relaxed text-slate-700">{feedback.summary}</p>
-        </Card>
-      )}
-
       {section && (
         <>
           <SectionTabs sections={feedback.sections} scores={scores} selected={section} onSelect={setSelected} />
@@ -94,7 +88,7 @@ function SectionTabs({
     <div>
       <h2 className="font-display text-lg font-semibold tracking-tight sm:text-xl">Section-wise feedback</h2>
       <p className="mt-1 text-sm text-subtle">Pick a section to see its gaps and action plan.</p>
-      <div role="tablist" aria-label="Assessment sections" className="no-print mt-4 flex gap-2 overflow-x-auto pb-1">
+      <div role="tablist" aria-label="Assessment sections" className="no-print -mx-1 mt-3 flex gap-2 overflow-x-auto px-1 py-1">
         {sections.map((sec, i) => {
           const active = sec === selected;
           const score = scores.find((sc) => sc.title === sec.title);
@@ -106,8 +100,8 @@ function SectionTabs({
               role="tab"
               aria-selected={active}
               onClick={() => onSelect(i)}
-              className={`min-w-40 shrink-0 rounded-xl border px-4 py-3 text-left transition ${
-                active ? "border-brand bg-white shadow-sm ring-1 ring-brand" : "border-line bg-slate-50 hover:border-slate-300 hover:bg-white"
+              className={`min-w-40 shrink-0 rounded-xl border px-4 py-3 text-left transition-colors ${
+                active ? "border-brand bg-white shadow-sm" : "border-line bg-slate-50 hover:border-slate-300 hover:bg-white"
               }`}
             >
               <span className={`block text-sm font-semibold ${active ? "text-ink" : "text-slate-700"}`}>{sec.title}</span>
